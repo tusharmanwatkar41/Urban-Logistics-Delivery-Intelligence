@@ -1,0 +1,1001 @@
+﻿Order_ID,Order_Date,Delivery_Area,Distance_KM,Traffic_Level,Delivery_Partner,Expected_Time_Min,Actual_Delivery_Time_Min,Delivery_Cost_INR,Delivery_Status,Delay_Min
+PUN10001,2026-02-21 00:00:00,Hinjewadi,21,Medium,Partner D,67,69,108.07,Delayed,2
+PUN10002,2026-01-15 00:00:00,Baner,19.1,Low,Partner B,66,58,108.82,Delivered,-8
+PUN10003,2026-03-13 00:00:00,Baner,20.3,Low,Partner E,63,51,115.53,Delivered,-12
+PUN10004,2026-03-02 00:00:00,Hinjewadi,20.9,Low,Partner A,62,73,98.52,Delayed,11
+PUN10005,2026-01-21 00:00:00,Hadapsar,5.9,Low,Partner A,22,14,55.26,Delivered,-8
+PUN10006,2026-03-24 00:00:00,Kharadi,7,Medium,Partner E,29,13,57.47,Delivered,-16
+PUN10007,2026-03-28 00:00:00,Baner,16.4,High,Partner B,52,73,108.8,Delayed,21
+PUN10008,2026-03-16 00:00:00,Hinjewadi,22.8,High,Partner B,78,105,152.18,Delayed,27
+PUN10009,2026-03-16 00:00:00,Pimpri-Chinchwad,8.9,High,Partner B,30,38,77.8,Delayed,8
+PUN10010,2026-03-29 00:00:00,Hadapsar,15.3,Medium,Partner A,49,50,112.56,Failed,1
+PUN10011,2026-01-24 00:00:00,Kharadi,17.6,Medium,Partner D,57,57,120.35,Delivered,0
+PUN10012,2026-01-03 00:00:00,Baner,12.1,Medium,Partner B,42,46,95.17,Delayed,4
+PUN10013,2026-01-22 00:00:00,Kharadi,18.3,Medium,Partner A,57,78,95.35,Delayed,21
+PUN10014,2026-02-22 00:00:00,Hadapsar,22.6,Medium,Partner A,73,80,110.74,Delayed,7
+PUN10015,2026-01-02 00:00:00,Kharadi,16.2,Low,Partner D,46,56,85.2,Delayed,10
+PUN10016,2026-03-29 00:00:00,Kothrud,14.2,Medium,Partner E,49,45,95.99,Delivered,-4
+PUN10017,2026-01-30 00:00:00,Viman Nagar,11.8,High,Partner E,41,54,102.47,Delayed,13
+PUN10018,2026-02-07 00:00:00,Kothrud,15.1,Low,Partner B,54,65,101.88,Delayed,11
+PUN10019,2026-01-02 00:00:00,Hadapsar,9.9,Low,Partner B,38,28,72.13,Delivered,-10
+PUN10020,2026-03-05 00:00:00,Baner,10.7,Medium,Partner D,35,55,91.94,Delayed,20
+PUN10021,2026-03-01 00:00:00,Hinjewadi,14,High,Partner B,42,52,112.86,Delayed,10
+PUN10022,2026-01-21 00:00:00,Wakad,3.1,Medium,Partner D,19,23,46.67,Failed,4
+PUN10023,2026-02-02 00:00:00,Hinjewadi,6.9,Medium,Partner A,27,55,60.27,Delayed,28
+PUN10024,2026-03-17 00:00:00,Kharadi,14.3,Low,Partner B,52,47,92.79,Delivered,-5
+PUN10025,2026-02-27 00:00:00,Wakad,11.6,Medium,Partner A,35,45,75.39,Delayed,10
+PUN10026,2026-01-22 00:00:00,Wakad,9.3,Medium,Partner C,35,50,65.06,Delayed,15
+PUN10027,2026-03-30 00:00:00,Kharadi,18.7,High,Partner D,63,84,125.98,Delayed,21
+PUN10028,2026-02-18 00:00:00,Kharadi,17.8,Medium,Partner C,62,73,124.96,Delayed,11
+PUN10029,2026-02-28 00:00:00,Baner,5.4,Low,Partner B,23,22,42.57,Failed,-1
+PUN10030,2026-02-11 00:00:00,Hadapsar,22.1,Low,Partner A,70,54,135.05,Delivered,-16
+PUN10031,2026-03-01 00:00:00,Pimpri-Chinchwad,13.1,Low,Partner B,43,47,90.88,Delayed,4
+PUN10032,2026-03-21 00:00:00,Hinjewadi,18.9,Medium,Partner C,49,48,114.49,Delivered,-1
+PUN10033,2026-01-15 00:00:00,Hadapsar,15,Medium,Partner B,50,67,82.15,Delayed,17
+PUN10034,2026-03-03 00:00:00,Kothrud,24.9,Medium,Partner E,77,101,120.57,Delayed,24
+PUN10035,2026-03-03 00:00:00,Baner,19.2,Medium,Partner C,66,52,126.56,Delivered,-14
+PUN10036,2026-02-16 00:00:00,Baner,18.1,Medium,Partner B,55,79,121.51,Delayed,24
+PUN10037,2026-03-03 00:00:00,Pimpri-Chinchwad,19.8,Low,Partner A,54,49,128.87,Delivered,-5
+PUN10038,2026-02-20 00:00:00,Kothrud,4.9,Low,Partner B,20,18,46.84,Delivered,-2
+PUN10039,2026-02-24 00:00:00,Hinjewadi,6.3,High,Partner A,25,32,65.85,Delayed,7
+PUN10040,2026-03-05 00:00:00,Viman Nagar,18.3,Low,Partner E,52,54,85.45,Delayed,2
+PUN10041,2026-01-03 00:00:00,Kothrud,13.1,Medium,Partner B,46,55,97.92,Delayed,9
+PUN10042,2026-02-20 00:00:00,Hinjewadi,19.2,High,Partner E,55,86,111.42,Delayed,31
+PUN10043,2026-01-07 00:00:00,Wakad,3.9,Medium,Partner C,22,21,49.9,Delivered,-1
+PUN10044,2026-01-21 00:00:00,Kharadi,14.1,High,Partner A,52,90,104.47,Delayed,38
+PUN10045,2026-03-14 00:00:00,Baner,10.4,Medium,Partner C,37,53,66.84,Delayed,16
+PUN10046,2026-02-08 00:00:00,Hinjewadi,12.2,High,Partner A,46,65,89.19,Delayed,19
+PUN10047,2026-01-18 00:00:00,Hadapsar,15.7,Low,Partner E,53,51,88.11,Delivered,-2
+PUN10048,2026-01-04 00:00:00,Pimpri-Chinchwad,13.3,Low,Partner D,44,40,74.2,Delivered,-4
+PUN10049,2026-03-30 00:00:00,Kharadi,14.2,Medium,Partner B,41,46,82.44,Delayed,5
+PUN10050,2026-03-01 00:00:00,Hadapsar,12.9,High,Partner E,42,62,107.18,Delayed,20
+PUN10051,2026-01-14 00:00:00,Kharadi,11.1,High,Partner A,38,53,100.86,Delayed,15
+PUN10052,2026-01-09 00:00:00,Baner,19.6,Low,Partner A,66,58,96.42,Delivered,-8
+PUN10053,2026-03-31 00:00:00,Kothrud,1.8,Medium,Partner A,15,25,43.88,Delayed,10
+PUN10054,2026-02-22 00:00:00,Viman Nagar,15.6,High,Partner A,55,63,106.84,Delayed,8
+PUN10055,2026-01-02 00:00:00,Kothrud,14.8,Medium,Partner B,50,62,98.15,Delayed,12
+PUN10056,2026-03-25 00:00:00,Hinjewadi,18.3,High,Partner C,49,64,139.06,Delayed,15
+PUN10057,2026-03-01 00:00:00,Pimpri-Chinchwad,15.6,High,Partner D,57,83,121.05,Delayed,26
+PUN10058,2026-03-12 00:00:00,Kothrud,20.9,Medium,Partner B,63,83,139.77,Delayed,20
+PUN10059,2026-02-13 00:00:00,Baner,24,Medium,Partner A,67,87,115.21,Delayed,20
+PUN10060,2026-01-08 00:00:00,Pimpri-Chinchwad,9.5,Medium,Partner B,35,47,65.16,Delayed,12
+PUN10061,2026-02-16 00:00:00,Hinjewadi,6.8,Low,Partner E,24,29,60.59,Delayed,5
+PUN10062,2026-02-04 00:00:00,Wakad,11.5,High,Partner A,40,54,90.65,Delayed,14
+PUN10063,2026-03-19 00:00:00,Kothrud,8.3,Medium,Partner D,31,47,65.87,Delayed,16
+PUN10064,2026-03-22 00:00:00,Kothrud,16,High,Partner A,49,76,121.99,Delayed,27
+PUN10065,2026-02-05 00:00:00,Viman Nagar,22.9,Low,Partner D,78,59,141.58,Delivered,-19
+PUN10066,2026-02-19 00:00:00,Hinjewadi,4.8,High,Partner D,22,45,69.75,Delayed,23
+PUN10067,2026-01-04 00:00:00,Hadapsar,3.9,Medium,Partner C,19,43,49.78,Delayed,24
+PUN10068,2026-01-02 00:00:00,Kothrud,7.5,Low,Partner C,28,24,63.48,Delivered,-4
+PUN10069,2026-01-06 00:00:00,Baner,18.6,Low,Partner B,64,57,82.7,Delivered,-7
+PUN10070,2026-02-23 00:00:00,Kothrud,15.4,High,Partner B,44,57,93.11,Delayed,13
+PUN10071,2026-01-04 00:00:00,Viman Nagar,3.9,Medium,Partner D,19,10,52.78,Delivered,-9
+PUN10072,2026-02-23 00:00:00,Wakad,23.1,High,Partner A,57,77,117.94,Delayed,20
+PUN10073,2026-03-04 00:00:00,Viman Nagar,20.1,Low,Partner E,50,50,101.61,Delivered,0
+PUN10074,2026-01-18 00:00:00,Kothrud,2,Low,Partner E,16,18,34.36,Delayed,2
+PUN10075,2026-03-31 00:00:00,Pimpri-Chinchwad,16.8,Medium,Partner A,56,69,99.57,Delayed,13
+PUN10076,2026-02-13 00:00:00,Hadapsar,19.6,Medium,Partner A,56,54,102.6,Delivered,-2
+PUN10077,2026-02-03 00:00:00,Kharadi,10.3,Medium,Partner C,38,49,73.14,Delayed,11
+PUN10078,2026-03-15 00:00:00,Kothrud,3.1,High,Partner E,17,40,57.85,Delayed,23
+PUN10079,2026-03-03 00:00:00,Hinjewadi,3.3,High,Partner D,20,32,58.82,Delayed,12
+PUN10080,2026-01-14 00:00:00,Kothrud,3.9,High,Partner B,22,45,64.33,Delayed,23
+PUN10081,2026-02-17 00:00:00,Hadapsar,21.3,High,Partner C,61,80,148.85,Delayed,19
+PUN10082,2026-01-15 00:00:00,Hinjewadi,22.9,Medium,Partner E,75,75,129.85,Delivered,0
+PUN10083,2026-03-13 00:00:00,Baner,4.4,Medium,Partner A,22,33,57.5,Delayed,11
+PUN10084,2026-03-19 00:00:00,Pimpri-Chinchwad,7,Medium,Partner E,26,31,58,Delayed,5
+PUN10085,2026-03-28 00:00:00,Hinjewadi,5.4,High,Partner D,22,48,64.65,Delayed,26
+PUN10086,2026-03-03 00:00:00,Viman Nagar,5.9,Low,Partner C,25,22,54.91,Delivered,-3
+PUN10087,2026-02-09 00:00:00,Wakad,21.2,Medium,Partner A,69,62,118.63,Delivered,-7
+PUN10088,2026-03-26 00:00:00,Viman Nagar,9.3,Low,Partner D,38,41,75.71,Delayed,3
+PUN10089,2026-03-21 00:00:00,Kharadi,8.8,Medium,Partner B,34,45,71.66,Delayed,11
+PUN10090,2026-03-23 00:00:00,Hinjewadi,6.8,High,Partner C,29,34,78.86,Delayed,5
+PUN10091,2026-02-22 00:00:00,Baner,15.8,High,Partner D,51,78,108.29,Delayed,27
+PUN10092,2026-01-24 00:00:00,Kothrud,10.4,Low,Partner D,39,47,67.25,Delayed,8
+PUN10093,2026-01-26 00:00:00,Pimpri-Chinchwad,19,High,Partner A,63,71,120.19,Delayed,8
+PUN10094,2026-03-30 00:00:00,Hinjewadi,6.3,Medium,Partner B,25,25,65.23,Delivered,0
+PUN10095,2026-03-01 00:00:00,Viman Nagar,20,Low,Partner D,61,59,112.38,Delivered,-2
+PUN10096,2026-02-10 00:00:00,Hinjewadi,15.7,Medium,Partner C,54,53,119.14,Delivered,-1
+PUN10097,2026-01-29 00:00:00,Hinjewadi,4.2,Medium,Partner D,19,35,50.23,Delayed,16
+PUN10098,2026-01-15 00:00:00,Hinjewadi,11.2,Low,Partner E,41,43,61.42,Delayed,2
+PUN10099,2026-02-14 00:00:00,Baner,21.8,High,Partner C,57,62,131.83,Delayed,5
+PUN10100,2026-03-06 00:00:00,Pimpri-Chinchwad,23.2,Medium,Partner C,68,66,140.37,Delivered,-2
+PUN10101,2026-03-30 00:00:00,Hadapsar,12.4,High,Partner D,45,77,108.88,Delayed,32
+PUN10102,2026-03-12 00:00:00,Hadapsar,12.8,Medium,Partner A,39,65,84.48,Delayed,26
+PUN10103,2026-01-09 00:00:00,Hinjewadi,23.1,Low,Partner C,62,68,132.06,Delayed,6
+PUN10104,2026-03-29 00:00:00,Baner,15.3,Medium,Partner E,47,52,94.3,Delayed,5
+PUN10105,2026-01-01 00:00:00,Baner,2.3,Low,Partner A,17,12,35.45,Delivered,-5
+PUN10106,2026-01-08 00:00:00,Kharadi,22.9,Medium,Partner A,56,71,154.36,Delayed,15
+PUN10107,2026-03-29 00:00:00,Hinjewadi,7.3,High,Partner A,31,50,71.12,Delayed,19
+PUN10108,2026-03-04 00:00:00,Viman Nagar,15.1,Medium,Partner C,43,32,95.56,Delivered,-11
+PUN10109,2026-01-11 00:00:00,Viman Nagar,5.4,Medium,Partner A,26,46,64.61,Delayed,20
+PUN10110,2026-03-22 00:00:00,Wakad,2.3,Low,Partner D,17,33,36.89,Delayed,16
+PUN10111,2026-01-08 00:00:00,Pimpri-Chinchwad,8.8,Low,Partner A,32,41,63.82,Delayed,9
+PUN10112,2026-02-04 00:00:00,Hinjewadi,19.8,Low,Partner E,60,47,109.97,Delivered,-13
+PUN10113,2026-02-04 00:00:00,Wakad,8,Medium,Partner B,30,30,64.69,Failed,0
+PUN10114,2026-02-02 00:00:00,Viman Nagar,6.7,Low,Partner E,28,10,53.76,Delivered,-18
+PUN10115,2026-01-05 00:00:00,Viman Nagar,6.5,Medium,Partner C,24,51,68.28,Delayed,27
+PUN10116,2026-02-10 00:00:00,Hinjewadi,13.6,Medium,Partner A,38,42,99.1,Delayed,4
+PUN10117,2026-01-28 00:00:00,Wakad,24.4,Medium,Partner A,60,96,125.89,Delayed,36
+PUN10118,2026-01-07 00:00:00,Wakad,12.3,Low,Partner D,40,63,68.1,Delayed,23
+PUN10119,2026-03-14 00:00:00,Hinjewadi,14.6,Medium,Partner A,43,40,88.48,Delivered,-3
+PUN10120,2026-03-13 00:00:00,Pimpri-Chinchwad,21.7,High,Partner E,67,77,119.31,Delayed,10
+PUN10121,2026-01-12 00:00:00,Kharadi,14.1,Medium,Partner C,52,66,80.67,Delayed,14
+PUN10122,2026-02-03 00:00:00,Wakad,5.8,Medium,Partner B,24,11,58.48,Delivered,-13
+PUN10123,2026-02-02 00:00:00,Kharadi,8.5,Low,Partner A,32,27,52.91,Delivered,-5
+PUN10124,2026-02-17 00:00:00,Kothrud,8.8,High,Partner B,31,43,75.18,Delayed,12
+PUN10125,2026-01-23 00:00:00,Pimpri-Chinchwad,10.8,Medium,Partner A,41,71,82.18,Delayed,30
+PUN10126,2026-03-03 00:00:00,Viman Nagar,11.5,Medium,Partner C,43,53,74.23,Delayed,10
+PUN10127,2026-03-29 00:00:00,Hadapsar,20.3,High,Partner E,68,83,109.14,Delayed,15
+PUN10128,2026-02-06 00:00:00,Pimpri-Chinchwad,9.7,Medium,Partner C,39,39,71.8,Delivered,0
+PUN10129,2026-02-13 00:00:00,Kharadi,12.5,Medium,Partner B,35,54,79.38,Delayed,19
+PUN10130,2026-03-27 00:00:00,Kharadi,16.2,Medium,Partner A,56,58,104.47,Delayed,2
+PUN10131,2026-02-04 00:00:00,Kharadi,10.4,Low,Partner B,39,38,58.86,Delivered,-1
+PUN10132,2026-03-06 00:00:00,Baner,21.2,High,Partner E,57,67,148.44,Delayed,10
+PUN10133,2026-02-16 00:00:00,Pimpri-Chinchwad,15.3,High,Partner C,55,55,125.56,Delivered,0
+PUN10134,2026-03-19 00:00:00,Wakad,8.4,Medium,Partner B,28,24,75.81,Delivered,-4
+PUN10135,2026-01-03 00:00:00,Wakad,18.3,Low,Partner B,59,53,104.28,Delivered,-6
+PUN10136,2026-01-01 00:00:00,Baner,13.9,Low,Partner E,41,38,96.61,Delivered,-3
+PUN10137,2026-01-05 00:00:00,Wakad,14.1,Medium,Partner A,44,49,101.8,Delayed,5
+PUN10138,2026-03-31 00:00:00,Baner,12.8,High,Partner B,45,62,83.74,Delayed,17
+PUN10139,2026-01-14 00:00:00,Kharadi,13.2,Medium,Partner E,44,46,87.6,Delayed,2
+PUN10140,2026-01-27 00:00:00,Hinjewadi,19.5,Medium,Partner A,57,81,134.98,Delayed,24
+PUN10141,2026-01-09 00:00:00,Pimpri-Chinchwad,3.9,High,Partner A,19,48,60.07,Delayed,29
+PUN10142,2026-03-20 00:00:00,Kothrud,9.4,Low,Partner C,37,35,54.03,Delivered,-2
+PUN10143,2026-01-15 00:00:00,Kharadi,3.3,Medium,Partner E,17,28,51.06,Delayed,11
+PUN10144,2026-03-31 00:00:00,Kothrud,19.2,Low,Partner A,57,53,121.1,Delivered,-4
+PUN10145,2026-02-11 00:00:00,Viman Nagar,7.9,High,Partner C,33,17,71.87,Delivered,-16
+PUN10146,2026-03-18 00:00:00,Kharadi,22.6,Medium,Partner D,74,82,133.16,Delayed,8
+PUN10147,2026-02-20 00:00:00,Hadapsar,13.9,Low,Partner E,43,47,73.37,Failed,4
+PUN10148,2026-03-04 00:00:00,Wakad,20.3,Medium,Partner D,66,55,132.4,Delivered,-11
+PUN10149,2026-02-21 00:00:00,Hadapsar,24.5,Medium,Partner A,79,93,125.13,Delayed,14
+PUN10150,2026-01-04 00:00:00,Hinjewadi,21.2,High,Partner E,71,86,125.36,Delayed,15
+PUN10151,2026-01-23 00:00:00,Kothrud,21.9,High,Partner C,66,88,156.96,Delayed,22
+PUN10152,2026-01-15 00:00:00,Pimpri-Chinchwad,11.1,Medium,Partner A,34,39,81.52,Delayed,5
+PUN10153,2026-02-12 00:00:00,Kharadi,14.5,Low,Partner E,43,58,92.78,Delayed,15
+PUN10154,2026-01-29 00:00:00,Pimpri-Chinchwad,7.5,Low,Partner E,27,30,55.04,Delayed,3
+PUN10155,2026-02-05 00:00:00,Hinjewadi,6.1,Low,Partner D,26,38,47.84,Delayed,12
+PUN10156,2026-01-13 00:00:00,Hinjewadi,13.4,Medium,Partner A,37,58,96.15,Delayed,21
+PUN10157,2026-02-01 00:00:00,Wakad,15.5,High,Partner C,51,56,97.5,Delayed,5
+PUN10158,2026-03-12 00:00:00,Hinjewadi,9.5,Medium,Partner C,32,31,72.36,Delivered,-1
+PUN10159,2026-02-28 00:00:00,Kharadi,14.9,Low,Partner A,44,49,77.49,Delayed,5
+PUN10160,2026-03-27 00:00:00,Kharadi,22.4,Medium,Partner A,75,79,141.16,Delayed,4
+PUN10161,2026-01-28 00:00:00,Pimpri-Chinchwad,14.6,High,Partner B,46,61,123.26,Delayed,15
+PUN10162,2026-03-07 00:00:00,Pimpri-Chinchwad,18.4,High,Partner D,49,82,145.99,Failed,33
+PUN10163,2026-02-11 00:00:00,Kothrud,20.4,High,Partner A,68,82,129.16,Delayed,14
+PUN10164,2026-02-14 00:00:00,Kharadi,24.7,Medium,Partner A,61,57,124.69,Delivered,-4
+PUN10165,2026-03-03 00:00:00,Hadapsar,15.7,Low,Partner B,53,43,89.48,Delivered,-10
+PUN10166,2026-02-26 00:00:00,Kothrud,20.5,High,Partner B,67,111,149.92,Delayed,44
+PUN10167,2026-01-06 00:00:00,Wakad,24.1,Medium,Partner E,67,73,119.71,Delayed,6
+PUN10168,2026-01-28 00:00:00,Kothrud,23.7,Medium,Partner C,77,69,162.51,Delivered,-8
+PUN10169,2026-01-28 00:00:00,Baner,4.8,High,Partner D,22,19,63.5,Delivered,-3
+PUN10170,2026-02-13 00:00:00,Pimpri-Chinchwad,11.1,High,Partner E,37,48,105.66,Delayed,11
+PUN10171,2026-03-25 00:00:00,Hadapsar,9.1,Medium,Partner A,29,35,81.38,Delayed,6
+PUN10172,2026-01-30 00:00:00,Pimpri-Chinchwad,3.5,Medium,Partner B,18,37,52.57,Delayed,19
+PUN10173,2026-03-03 00:00:00,Baner,16.4,Medium,Partner C,58,76,97.23,Delayed,18
+PUN10174,2026-03-16 00:00:00,Baner,18.8,Medium,Partner E,55,63,91.81,Delayed,8
+PUN10175,2026-03-30 00:00:00,Viman Nagar,21.4,Medium,Partner C,64,67,119.64,Delayed,3
+PUN10176,2026-03-03 00:00:00,Kharadi,4.4,High,Partner B,21,43,61.52,Failed,22
+PUN10177,2026-01-01 00:00:00,Wakad,22.1,High,Partner E,67,64,113.37,Delivered,-3
+PUN10178,2026-01-27 00:00:00,Hinjewadi,16.6,High,Partner E,44,86,115.77,Delayed,42
+PUN10179,2026-03-03 00:00:00,Baner,18,Low,Partner C,53,61,97.14,Delayed,8
+PUN10180,2026-03-18 00:00:00,Kothrud,22.9,High,Partner B,72,100,150.03,Delayed,28
+PUN10181,2026-01-03 00:00:00,Hinjewadi,16.2,High,Partner A,46,51,118.76,Delayed,5
+PUN10182,2026-03-11 00:00:00,Kothrud,9.4,Medium,Partner E,31,54,66.04,Delayed,23
+PUN10183,2026-03-13 00:00:00,Pimpri-Chinchwad,20.9,High,Partner A,52,64,158.75,Delayed,12
+PUN10184,2026-01-27 00:00:00,Kothrud,10,High,Partner B,34,41,79.67,Delayed,7
+PUN10185,2026-01-09 00:00:00,Hinjewadi,2.3,Medium,Partner E,17,25,44.46,Delayed,8
+PUN10186,2026-03-03 00:00:00,Hinjewadi,21,Medium,Partner E,53,60,123.63,Failed,7
+PUN10187,2026-02-06 00:00:00,Kharadi,9.6,Low,Partner A,31,18,73.31,Delivered,-13
+PUN10188,2026-02-20 00:00:00,Kothrud,19.7,Medium,Partner D,56,53,98.99,Delivered,-3
+PUN10189,2026-02-13 00:00:00,Wakad,10,Medium,Partner A,37,33,75.72,Delivered,-4
+PUN10190,2026-01-24 00:00:00,Kharadi,21.7,High,Partner A,67,73,144.2,Delayed,6
+PUN10191,2026-03-20 00:00:00,Hadapsar,6.7,Low,Partner D,26,21,48.7,Delivered,-5
+PUN10192,2026-02-28 00:00:00,Viman Nagar,24.4,Low,Partner B,77,60,136.48,Delivered,-17
+PUN10193,2026-02-01 00:00:00,Hadapsar,19.8,Medium,Partner B,62,62,140.12,Delivered,0
+PUN10194,2026-03-29 00:00:00,Wakad,4.2,Low,Partner E,22,35,48.07,Failed,13
+PUN10195,2026-02-21 00:00:00,Kharadi,14.8,Low,Partner C,52,62,70.6,Delayed,10
+PUN10196,2026-03-03 00:00:00,Viman Nagar,24.7,Low,Partner C,66,53,113.65,Delivered,-13
+PUN10197,2026-02-27 00:00:00,Kharadi,12.6,Low,Partner E,39,50,72.57,Delayed,11
+PUN10198,2026-02-21 00:00:00,Hinjewadi,5.8,Low,Partner C,22,10,48.19,Delivered,-12
+PUN10199,2026-01-12 00:00:00,Viman Nagar,12.9,Medium,Partner A,40,77,81.51,Delayed,37
+PUN10200,2026-02-08 00:00:00,Pimpri-Chinchwad,13.5,Medium,Partner A,50,74,82.37,Delayed,24
+PUN10201,2026-01-02 00:00:00,Kothrud,18.9,High,Partner D,55,66,146.8,Failed,11
+PUN10202,2026-01-03 00:00:00,Hadapsar,17.9,Medium,Partner D,50,63,129.8,Delayed,13
+PUN10203,2026-02-25 00:00:00,Viman Nagar,11,High,Partner E,40,41,79.29,Delayed,1
+PUN10204,2026-03-22 00:00:00,Kothrud,6.6,Low,Partner E,27,28,50.39,Delayed,1
+PUN10205,2026-02-28 00:00:00,Kharadi,16.7,Low,Partner E,46,44,92.01,Delivered,-2
+PUN10206,2026-01-02 00:00:00,Wakad,11.4,High,Partner A,37,45,86.01,Delayed,8
+PUN10207,2026-01-02 00:00:00,Viman Nagar,4.6,Low,Partner C,21,15,46.03,Delivered,-6
+PUN10208,2026-02-23 00:00:00,Kothrud,22.7,Medium,Partner E,73,74,139.44,Delayed,1
+PUN10209,2026-03-28 00:00:00,Kharadi,17.7,Medium,Partner E,46,40,125.73,Delivered,-6
+PUN10210,2026-01-01 00:00:00,Kharadi,17.6,Medium,Partner A,50,48,120.4,Delivered,-2
+PUN10211,2026-01-19 00:00:00,Kharadi,20.8,Low,Partner A,62,45,115.61,Delivered,-17
+PUN10212,2026-01-02 00:00:00,Wakad,13.9,Medium,Partner A,42,60,99.41,Delayed,18
+PUN10213,2026-02-22 00:00:00,Hinjewadi,20.7,Medium,Partner C,64,61,111.28,Delivered,-3
+PUN10214,2026-02-13 00:00:00,Wakad,13.2,Low,Partner E,43,28,84.17,Delivered,-15
+PUN10215,2026-03-31 00:00:00,Wakad,3.1,Medium,Partner B,17,35,48.09,Delayed,18
+PUN10216,2026-02-01 00:00:00,Pimpri-Chinchwad,11,High,Partner B,42,64,81.67,Delayed,22
+PUN10217,2026-03-11 00:00:00,Hadapsar,13.2,High,Partner E,45,73,92.6,Delayed,28
+PUN10218,2026-02-01 00:00:00,Kharadi,18.4,Low,Partner E,49,60,93.62,Delayed,11
+PUN10219,2026-03-09 00:00:00,Kothrud,4,High,Partner E,20,61,66.24,Failed,41
+PUN10220,2026-02-24 00:00:00,Viman Nagar,4.8,Medium,Partner E,23,29,52.16,Delayed,6
+PUN10221,2026-03-16 00:00:00,Hadapsar,7.7,Medium,Partner C,31,22,63.67,Delivered,-9
+PUN10222,2026-02-25 00:00:00,Kharadi,7.8,Low,Partner B,27,30,55.6,Delayed,3
+PUN10223,2026-01-17 00:00:00,Baner,18.7,High,Partner D,66,76,132.13,Delayed,10
+PUN10224,2026-02-07 00:00:00,Wakad,7.4,Low,Partner B,28,17,49.39,Delivered,-11
+PUN10225,2026-01-24 00:00:00,Baner,16.4,Medium,Partner B,45,54,123.31,Delayed,9
+PUN10226,2026-03-10 00:00:00,Kharadi,13.1,Low,Partner A,39,49,92.65,Delayed,10
+PUN10227,2026-03-11 00:00:00,Hadapsar,15,High,Partner E,41,49,111.65,Delayed,8
+PUN10228,2026-03-27 00:00:00,Kothrud,21.2,High,Partner E,69,102,144.32,Delayed,33
+PUN10229,2026-01-11 00:00:00,Hadapsar,11,High,Partner E,33,39,78.46,Delayed,6
+PUN10230,2026-01-16 00:00:00,Pimpri-Chinchwad,19.6,Medium,Partner A,52,57,110.41,Delayed,5
+PUN10231,2026-03-14 00:00:00,Kothrud,11.4,Low,Partner C,42,47,81.88,Delayed,5
+PUN10232,2026-02-28 00:00:00,Kothrud,9.8,Medium,Partner C,33,36,66.3,Failed,3
+PUN10233,2026-03-11 00:00:00,Kharadi,24,Medium,Partner D,59,46,123.94,Delivered,-13
+PUN10234,2026-03-21 00:00:00,Hinjewadi,5.8,Low,Partner C,22,33,50.89,Delayed,11
+PUN10235,2026-01-03 00:00:00,Kharadi,3.6,Medium,Partner C,18,19,48.11,Delayed,1
+PUN10236,2026-01-20 00:00:00,Wakad,19.6,High,Partner E,53,80,149.56,Delayed,27
+PUN10237,2026-02-28 00:00:00,Hadapsar,3.1,High,Partner B,18,21,55.32,Delayed,3
+PUN10238,2026-02-05 00:00:00,Kothrud,21.2,High,Partner C,56,61,150.86,Delayed,5
+PUN10239,2026-01-19 00:00:00,Kharadi,11.8,High,Partner C,35,63,95.38,Delayed,28
+PUN10240,2026-03-31 00:00:00,Kharadi,23,Low,Partner A,74,78,137.14,Delayed,4
+PUN10241,2026-03-08 00:00:00,Hadapsar,18.5,Medium,Partner D,59,62,104.87,Delayed,3
+PUN10242,2026-01-19 00:00:00,Hadapsar,15.8,High,Partner A,48,70,112.72,Delayed,22
+PUN10243,2026-01-20 00:00:00,Pimpri-Chinchwad,23.8,Low,Partner E,71,60,147.38,Delivered,-11
+PUN10244,2026-03-12 00:00:00,Kothrud,10.8,High,Partner B,35,54,90.01,Delayed,19
+PUN10245,2026-02-21 00:00:00,Viman Nagar,23.9,Medium,Partner D,69,79,128.19,Delayed,10
+PUN10246,2026-02-02 00:00:00,Pimpri-Chinchwad,4.7,Medium,Partner A,22,26,55.4,Delayed,4
+PUN10247,2026-02-09 00:00:00,Baner,12.9,Medium,Partner C,41,39,96.83,Delivered,-2
+PUN10248,2026-02-08 00:00:00,Wakad,7.8,High,Partner C,33,52,77.05,Failed,19
+PUN10249,2026-03-23 00:00:00,Wakad,14.2,High,Partner D,39,56,120.93,Delayed,17
+PUN10250,2026-01-01 00:00:00,Viman Nagar,5.3,Low,Partner C,25,19,44.81,Delivered,-6
+PUN10251,2026-01-11 00:00:00,Hinjewadi,21.3,High,Partner A,55,61,134.22,Delayed,6
+PUN10252,2026-02-26 00:00:00,Pimpri-Chinchwad,21.4,Low,Partner A,70,70,129.7,Delivered,0
+PUN10253,2026-03-30 00:00:00,Viman Nagar,23.9,Medium,Partner C,73,75,147.87,Delayed,2
+PUN10254,2026-02-19 00:00:00,Hinjewadi,5.1,Medium,Partner C,25,21,61.31,Delivered,-4
+PUN10255,2026-01-23 00:00:00,Hinjewadi,16.1,Medium,Partner E,44,53,123.42,Delayed,9
+PUN10256,2026-01-31 00:00:00,Viman Nagar,12.6,Medium,Partner B,42,69,86.25,Delayed,27
+PUN10257,2026-02-11 00:00:00,Wakad,9.6,High,Partner D,34,48,76.47,Delayed,14
+PUN10258,2026-01-07 00:00:00,Baner,9.8,High,Partner A,37,73,75.15,Delayed,36
+PUN10259,2026-01-16 00:00:00,Wakad,11.2,Medium,Partner D,38,71,88.95,Delayed,33
+PUN10260,2026-03-31 00:00:00,Kharadi,18.1,Low,Partner E,56,45,118.85,Delivered,-11
+PUN10261,2026-03-01 00:00:00,Wakad,15.6,High,Partner A,48,66,100.41,Delayed,18
+PUN10262,2026-01-02 00:00:00,Wakad,12.3,High,Partner E,38,81,86.77,Delayed,43
+PUN10263,2026-01-01 00:00:00,Pimpri-Chinchwad,3.3,High,Partner E,18,35,55.41,Delayed,17
+PUN10264,2026-02-17 00:00:00,Viman Nagar,3.3,Low,Partner C,17,17,41.69,Delivered,0
+PUN10265,2026-01-12 00:00:00,Viman Nagar,1.6,Low,Partner D,15,10,31.05,Delivered,-5
+PUN10266,2026-03-10 00:00:00,Kharadi,24.2,Low,Partner D,76,70,121.9,Delivered,-6
+PUN10267,2026-02-06 00:00:00,Kharadi,1.6,Low,Partner C,15,22,31.81,Delayed,7
+PUN10268,2026-02-01 00:00:00,Pimpri-Chinchwad,3.9,Medium,Partner D,19,56,54.88,Delayed,37
+PUN10269,2026-01-09 00:00:00,Viman Nagar,8.9,High,Partner C,36,52,86.18,Delayed,16
+PUN10270,2026-01-19 00:00:00,Wakad,20.5,Medium,Partner A,68,56,128.02,Delivered,-12
+PUN10271,2026-02-17 00:00:00,Baner,24.1,Low,Partner E,75,58,107.88,Delivered,-17
+PUN10272,2026-03-21 00:00:00,Hinjewadi,20.1,Medium,Partner E,63,71,121.09,Delayed,8
+PUN10273,2026-01-03 00:00:00,Hadapsar,17.7,Low,Partner D,51,65,109.76,Delayed,14
+PUN10274,2026-01-20 00:00:00,Hinjewadi,13.8,Low,Partner B,49,57,99.98,Delayed,8
+PUN10275,2026-01-24 00:00:00,Kharadi,3.5,Medium,Partner E,19,33,47.26,Delayed,14
+PUN10276,2026-02-23 00:00:00,Kharadi,24,Medium,Partner C,60,84,107.57,Delayed,24
+PUN10277,2026-02-02 00:00:00,Hinjewadi,19.3,High,Partner B,55,64,106.53,Delayed,9
+PUN10278,2026-01-24 00:00:00,Hadapsar,16.5,High,Partner B,58,76,110,Delayed,18
+PUN10279,2026-03-16 00:00:00,Wakad,19.3,Medium,Partner E,65,67,132.49,Delayed,2
+PUN10280,2026-03-13 00:00:00,Baner,18.5,Medium,Partner E,65,70,90.83,Delayed,5
+PUN10281,2026-02-05 00:00:00,Baner,16.5,High,Partner E,53,59,113.34,Delayed,6
+PUN10282,2026-02-07 00:00:00,Hinjewadi,24.5,Medium,Partner C,65,69,128.67,Delayed,4
+PUN10283,2026-03-25 00:00:00,Hadapsar,22.7,Low,Partner B,59,59,96.08,Delivered,0
+PUN10284,2026-03-30 00:00:00,Pimpri-Chinchwad,16.7,High,Partner D,47,61,113.9,Delayed,14
+PUN10285,2026-01-25 00:00:00,Kharadi,17.8,Low,Partner C,46,44,89.74,Delivered,-2
+PUN10286,2026-01-18 00:00:00,Kothrud,2.7,Medium,Partner A,16,29,45.48,Delayed,13
+PUN10287,2026-03-23 00:00:00,Wakad,17.2,Medium,Partner E,48,71,116.94,Delayed,23
+PUN10288,2026-03-07 00:00:00,Pimpri-Chinchwad,2.5,Medium,Partner B,16,40,45.76,Delayed,24
+PUN10289,2026-02-23 00:00:00,Hinjewadi,15.3,Medium,Partner C,55,72,85.67,Delayed,17
+PUN10290,2026-02-04 00:00:00,Baner,25,High,Partner A,71,74,180.09,Delayed,3
+PUN10291,2026-03-21 00:00:00,Kharadi,14.6,Low,Partner C,52,48,92.01,Delivered,-4
+PUN10292,2026-03-02 00:00:00,Pimpri-Chinchwad,12.6,Low,Partner C,43,40,86.92,Delivered,-3
+PUN10293,2026-02-10 00:00:00,Pimpri-Chinchwad,8.9,High,Partner D,30,40,73.46,Delayed,10
+PUN10294,2026-02-02 00:00:00,Viman Nagar,4.3,Medium,Partner D,20,32,48.41,Delayed,12
+PUN10295,2026-03-09 00:00:00,Viman Nagar,18.7,Low,Partner C,49,30,82.01,Delivered,-19
+PUN10296,2026-02-02 00:00:00,Hadapsar,6,High,Partner A,24,62,65.83,Delayed,38
+PUN10297,2026-01-14 00:00:00,Hadapsar,4.2,Medium,Partner B,21,43,51.95,Delayed,22
+PUN10298,2026-01-21 00:00:00,Hinjewadi,11.4,High,Partner B,34,58,105.87,Delayed,24
+PUN10299,2026-02-17 00:00:00,Pimpri-Chinchwad,20.2,High,Partner E,55,72,128.68,Delayed,17
+PUN10300,2026-01-20 00:00:00,Kothrud,19,Medium,Partner E,55,78,105.79,Failed,23
+PUN10301,2026-01-08 00:00:00,Baner,2.8,Medium,Partner B,18,34,47.33,Delayed,16
+PUN10302,2026-01-07 00:00:00,Hinjewadi,12.2,High,Partner C,44,75,85.01,Failed,31
+PUN10303,2026-03-08 00:00:00,Kothrud,13.8,Low,Partner C,48,47,87.43,Delivered,-1
+PUN10304,2026-01-17 00:00:00,Kharadi,16.6,High,Partner D,45,84,118.39,Delayed,39
+PUN10305,2026-02-02 00:00:00,Hadapsar,16.8,Low,Partner D,57,71,108.66,Delayed,14
+PUN10306,2026-02-17 00:00:00,Viman Nagar,10.1,Medium,Partner E,38,52,90.21,Delayed,14
+PUN10307,2026-03-17 00:00:00,Wakad,14.7,Medium,Partner B,48,71,88.32,Failed,23
+PUN10308,2026-02-28 00:00:00,Pimpri-Chinchwad,12.8,High,Partner C,48,61,99.71,Delayed,13
+PUN10309,2026-03-27 00:00:00,Kharadi,22.3,High,Partner B,62,66,162.57,Delayed,4
+PUN10310,2026-01-22 00:00:00,Viman Nagar,14,Low,Partner A,51,55,94.48,Delayed,4
+PUN10311,2026-01-30 00:00:00,Baner,11.9,Low,Partner B,45,44,75.2,Delivered,-1
+PUN10312,2026-02-07 00:00:00,Baner,11,High,Partner A,32,48,104,Delayed,16
+PUN10313,2026-02-20 00:00:00,Viman Nagar,15,Medium,Partner D,47,70,82.15,Delayed,23
+PUN10314,2026-02-23 00:00:00,Kharadi,20.4,Low,Partner D,71,73,133.68,Delayed,2
+PUN10315,2026-01-08 00:00:00,Viman Nagar,14.2,Medium,Partner E,40,51,79.39,Delayed,11
+PUN10316,2026-01-27 00:00:00,Kothrud,17,Medium,Partner B,53,57,109.26,Delayed,4
+PUN10317,2026-01-27 00:00:00,Hinjewadi,18.8,High,Partner B,66,95,143.25,Delayed,29
+PUN10318,2026-01-21 00:00:00,Hadapsar,13.7,Low,Partner A,45,53,75.1,Delayed,8
+PUN10319,2026-01-30 00:00:00,Kothrud,11.5,Medium,Partner D,35,53,83.08,Delayed,18
+PUN10320,2026-01-28 00:00:00,Wakad,22.1,Medium,Partner A,67,69,119.22,Delayed,2
+PUN10321,2026-03-05 00:00:00,Viman Nagar,11.3,High,Partner D,35,69,105.8,Delayed,34
+PUN10322,2026-03-10 00:00:00,Wakad,12.4,Medium,Partner A,41,71,97.73,Delayed,30
+PUN10323,2026-03-02 00:00:00,Wakad,24.8,Medium,Partner D,61,79,153.36,Delayed,18
+PUN10324,2026-02-17 00:00:00,Kothrud,1.5,Low,Partner A,15,10,31.7,Delivered,-5
+PUN10325,2026-01-19 00:00:00,Hadapsar,5.9,High,Partner D,25,33,74.8,Delayed,8
+PUN10326,2026-01-04 00:00:00,Kharadi,10.5,Medium,Partner A,39,42,76.8,Delayed,3
+PUN10327,2026-02-04 00:00:00,Baner,23.4,Low,Partner B,72,65,121.38,Delivered,-7
+PUN10328,2026-03-05 00:00:00,Hinjewadi,3.1,Medium,Partner E,18,25,49.96,Delayed,7
+PUN10329,2026-02-18 00:00:00,Pimpri-Chinchwad,1.7,Low,Partner A,15,23,31.62,Delayed,8
+PUN10330,2026-01-17 00:00:00,Baner,2.7,Low,Partner E,16,19,33.53,Delayed,3
+PUN10331,2026-02-13 00:00:00,Hadapsar,3.6,High,Partner B,19,39,56.47,Delayed,20
+PUN10332,2026-01-30 00:00:00,Pimpri-Chinchwad,2.4,Medium,Partner B,15,20,42.89,Delayed,5
+PUN10333,2026-02-15 00:00:00,Baner,12.8,High,Partner D,47,64,111.23,Delayed,17
+PUN10334,2026-01-06 00:00:00,Viman Nagar,15.1,Medium,Partner E,41,59,98.13,Delayed,18
+PUN10335,2026-02-06 00:00:00,Viman Nagar,7.9,High,Partner C,29,23,82.78,Delivered,-6
+PUN10336,2026-01-24 00:00:00,Kothrud,10.9,Low,Partner D,39,39,68.41,Delivered,0
+PUN10337,2026-02-15 00:00:00,Wakad,3.7,Medium,Partner E,19,30,48.49,Delayed,11
+PUN10338,2026-02-22 00:00:00,Pimpri-Chinchwad,9.4,High,Partner A,30,57,81.36,Delayed,27
+PUN10339,2026-03-01 00:00:00,Hadapsar,13.8,High,Partner A,45,51,113.8,Delayed,6
+PUN10340,2026-03-04 00:00:00,Hadapsar,18.7,Medium,Partner B,59,54,120.33,Delivered,-5
+PUN10341,2026-03-26 00:00:00,Baner,1.6,Medium,Partner C,15,30,43.55,Delayed,15
+PUN10342,2026-02-01 00:00:00,Kothrud,12.5,High,Partner A,40,35,103.74,Delivered,-5
+PUN10343,2026-03-28 00:00:00,Baner,8.5,Medium,Partner E,32,56,72.62,Delayed,24
+PUN10344,2026-02-02 00:00:00,Baner,21.5,High,Partner E,63,84,142.3,Delayed,21
+PUN10345,2026-03-08 00:00:00,Hadapsar,18.3,High,Partner A,59,96,143.01,Delayed,37
+PUN10346,2026-01-18 00:00:00,Baner,15.3,Low,Partner E,50,37,101.05,Delivered,-13
+PUN10347,2026-01-25 00:00:00,Wakad,8,Low,Partner E,30,25,49.48,Delivered,-5
+PUN10348,2026-02-23 00:00:00,Baner,22.9,Medium,Partner B,62,41,134.28,Delivered,-21
+PUN10349,2026-02-27 00:00:00,Pimpri-Chinchwad,2.6,Low,Partner C,15,10,37.27,Delivered,-5
+PUN10350,2026-03-08 00:00:00,Wakad,4.1,Medium,Partner B,19,25,54.97,Delayed,6
+PUN10351,2026-02-15 00:00:00,Hadapsar,10.7,High,Partner C,33,27,82.8,Delivered,-6
+PUN10352,2026-01-24 00:00:00,Kothrud,4.4,Medium,Partner E,21,24,57.74,Failed,3
+PUN10353,2026-02-01 00:00:00,Viman Nagar,24,High,Partner C,73,67,174.35,Delivered,-6
+PUN10354,2026-02-16 00:00:00,Pimpri-Chinchwad,20.3,Medium,Partner E,55,60,107.91,Delayed,5
+PUN10355,2026-03-27 00:00:00,Wakad,7.6,Medium,Partner E,32,54,74.57,Delayed,22
+PUN10356,2026-01-23 00:00:00,Kothrud,15.3,Low,Partner B,41,41,74.61,Delivered,0
+PUN10357,2026-03-07 00:00:00,Kothrud,24.6,Medium,Partner B,78,106,112.23,Delayed,28
+PUN10358,2026-01-27 00:00:00,Wakad,22.3,Medium,Partner D,69,86,109.1,Delayed,17
+PUN10359,2026-01-02 00:00:00,Hadapsar,15.6,Medium,Partner A,47,71,84.05,Delayed,24
+PUN10360,2026-03-31 00:00:00,Hinjewadi,22.7,High,Partner D,57,66,161.05,Delayed,9
+PUN10361,2026-01-17 00:00:00,Kothrud,24.7,Medium,Partner D,75,74,112.75,Delivered,-1
+PUN10362,2026-02-02 00:00:00,Kothrud,19,Medium,Partner C,55,67,104.9,Delayed,12
+PUN10363,2026-01-09 00:00:00,Hadapsar,3,Medium,Partner E,19,10,44.78,Delivered,-9
+PUN10364,2026-02-12 00:00:00,Hadapsar,10.9,Low,Partner E,38,44,65.75,Delayed,6
+PUN10365,2026-02-17 00:00:00,Baner,21.2,Medium,Partner E,72,76,103.4,Delayed,4
+PUN10366,2026-02-08 00:00:00,Hadapsar,6.9,Low,Partner A,25,41,57.22,Delayed,16
+PUN10367,2026-02-11 00:00:00,Kothrud,21,Low,Partner C,67,75,95,Delayed,8
+PUN10368,2026-01-26 00:00:00,Wakad,4.3,Low,Partner C,21,34,47.06,Delayed,13
+PUN10369,2026-02-19 00:00:00,Hinjewadi,2.6,Medium,Partner E,17,16,48.11,Delivered,-1
+PUN10370,2026-01-25 00:00:00,Kharadi,10.5,High,Partner D,33,64,76.86,Delayed,31
+PUN10371,2026-01-24 00:00:00,Baner,2.4,Medium,Partner A,16,41,47.57,Delayed,25
+PUN10372,2026-01-13 00:00:00,Kharadi,24,Medium,Partner D,70,78,108.74,Delayed,8
+PUN10373,2026-03-01 00:00:00,Wakad,20.9,Medium,Partner B,67,66,110.22,Delivered,-1
+PUN10374,2026-01-07 00:00:00,Hinjewadi,20.3,Low,Partner C,57,48,87.54,Delivered,-9
+PUN10375,2026-02-26 00:00:00,Hinjewadi,16.3,High,Partner C,57,90,107.59,Delayed,33
+PUN10376,2026-02-05 00:00:00,Hinjewadi,6.6,Medium,Partner D,24,64,63.28,Delayed,40
+PUN10377,2026-02-14 00:00:00,Viman Nagar,13.7,Medium,Partner A,48,44,103.39,Delivered,-4
+PUN10378,2026-01-20 00:00:00,Wakad,15.5,Medium,Partner C,54,49,94.6,Delivered,-5
+PUN10379,2026-03-06 00:00:00,Pimpri-Chinchwad,13.8,Low,Partner D,49,60,90.74,Delayed,11
+PUN10380,2026-01-08 00:00:00,Baner,7.6,Medium,Partner A,29,28,61.36,Delivered,-1
+PUN10381,2026-01-16 00:00:00,Baner,13.6,Medium,Partner D,43,63,101.32,Delayed,20
+PUN10382,2026-01-14 00:00:00,Hinjewadi,13,High,Partner A,49,73,91.67,Delayed,24
+PUN10383,2026-03-17 00:00:00,Wakad,24.9,Low,Partner E,66,66,108.64,Delivered,0
+PUN10384,2026-03-28 00:00:00,Viman Nagar,22.6,Medium,Partner A,68,81,113.28,Delayed,13
+PUN10385,2026-01-15 00:00:00,Hinjewadi,12.4,Medium,Partner B,43,56,77.84,Delayed,13
+PUN10386,2026-03-07 00:00:00,Hadapsar,16.1,Low,Partner E,53,51,93.94,Delivered,-2
+PUN10387,2026-02-01 00:00:00,Pimpri-Chinchwad,19.1,Medium,Partner D,52,39,132.64,Delivered,-13
+PUN10388,2026-03-28 00:00:00,Kharadi,2.3,High,Partner E,16,36,52.36,Delayed,20
+PUN10389,2026-03-04 00:00:00,Baner,22.5,High,Partner E,73,110,152.27,Delayed,37
+PUN10390,2026-03-27 00:00:00,Kharadi,21.7,Medium,Partner D,54,43,135.6,Delivered,-11
+PUN10391,2026-02-20 00:00:00,Kothrud,12.2,High,Partner D,46,52,108.21,Delayed,6
+PUN10392,2026-01-25 00:00:00,Hinjewadi,10.7,High,Partner B,32,55,83.63,Delayed,23
+PUN10393,2026-02-27 00:00:00,Hadapsar,7.9,High,Partner D,29,47,77.59,Delayed,18
+PUN10394,2026-03-04 00:00:00,Baner,12.7,Low,Partner C,36,41,92.5,Delayed,5
+PUN10395,2026-03-03 00:00:00,Kharadi,2.5,High,Partner C,15,25,56.62,Delayed,10
+PUN10396,2026-01-22 00:00:00,Pimpri-Chinchwad,21.5,Medium,Partner B,73,95,120.4,Delayed,22
+PUN10397,2026-02-27 00:00:00,Viman Nagar,2.3,High,Partner A,15,34,52.66,Delayed,19
+PUN10398,2026-02-27 00:00:00,Wakad,9.2,Medium,Partner A,32,48,68.64,Delayed,16
+PUN10399,2026-03-27 00:00:00,Baner,23.4,Low,Partner C,62,66,129.2,Delayed,4
+PUN10400,2026-02-18 00:00:00,Pimpri-Chinchwad,18.8,High,Partner D,59,79,135.15,Delayed,20
+PUN10401,2026-02-21 00:00:00,Kharadi,8.1,Medium,Partner B,31,47,61.82,Delayed,16
+PUN10402,2026-02-11 00:00:00,Wakad,7.4,High,Partner A,28,48,78.29,Delayed,20
+PUN10403,2026-03-11 00:00:00,Kharadi,1.6,High,Partner A,15,19,52,Delayed,4
+PUN10404,2026-01-15 00:00:00,Wakad,17.8,Medium,Partner E,61,82,111.27,Delayed,21
+PUN10405,2026-02-23 00:00:00,Viman Nagar,2.6,Low,Partner C,16,26,37.29,Delayed,10
+PUN10406,2026-03-01 00:00:00,Viman Nagar,14,Medium,Partner D,45,28,106.31,Delivered,-17
+PUN10407,2026-01-08 00:00:00,Hinjewadi,24.1,Low,Partner B,65,57,116.76,Failed,-8
+PUN10408,2026-02-22 00:00:00,Hinjewadi,4.1,Low,Partner A,21,34,46.41,Delayed,13
+PUN10409,2026-03-01 00:00:00,Baner,22.5,High,Partner E,64,60,121.54,Delivered,-4
+PUN10410,2026-01-05 00:00:00,Viman Nagar,24.8,Low,Partner C,72,83,110.13,Delayed,11
+PUN10411,2026-03-09 00:00:00,Hadapsar,2.9,Medium,Partner C,17,23,45.63,Delayed,6
+PUN10412,2026-01-06 00:00:00,Kharadi,22.2,High,Partner B,76,110,118.23,Delayed,34
+PUN10413,2026-02-16 00:00:00,Kharadi,13.6,Medium,Partner A,41,49,83.63,Delayed,8
+PUN10414,2026-02-24 00:00:00,Kharadi,22.8,Medium,Partner B,73,72,109.47,Delivered,-1
+PUN10415,2026-02-09 00:00:00,Baner,14.9,High,Partner B,46,68,120.31,Delayed,22
+PUN10416,2026-02-21 00:00:00,Kharadi,17.1,Low,Partner E,48,48,82.24,Delivered,0
+PUN10417,2026-01-16 00:00:00,Kothrud,14.3,High,Partner C,50,58,114.62,Delayed,8
+PUN10418,2026-01-13 00:00:00,Wakad,21.8,High,Partner D,61,106,113.01,Delayed,45
+PUN10419,2026-01-30 00:00:00,Kharadi,18.7,High,Partner C,64,70,145.44,Delayed,6
+PUN10420,2026-01-19 00:00:00,Pimpri-Chinchwad,13.7,Medium,Partner C,50,31,100.46,Delivered,-19
+PUN10421,2026-01-17 00:00:00,Wakad,21.9,Medium,Partner E,73,100,101.07,Delayed,27
+PUN10422,2026-03-04 00:00:00,Hinjewadi,7.3,Medium,Partner D,25,26,70.84,Delayed,1
+PUN10423,2026-01-19 00:00:00,Kharadi,5.2,High,Partner A,24,38,67.28,Delayed,14
+PUN10424,2026-02-27 00:00:00,Pimpri-Chinchwad,5.3,High,Partner D,23,37,71.23,Delayed,14
+PUN10425,2026-02-24 00:00:00,Hadapsar,9.3,Medium,Partner A,37,38,75.05,Delayed,1
+PUN10426,2026-03-31 00:00:00,Pimpri-Chinchwad,7.1,Low,Partner D,29,20,57.68,Delivered,-9
+PUN10427,2026-03-31 00:00:00,Viman Nagar,23.4,Low,Partner B,76,64,141.2,Delivered,-12
+PUN10428,2026-03-03 00:00:00,Viman Nagar,4,Low,Partner D,20,21,41.05,Delayed,1
+PUN10429,2026-01-23 00:00:00,Hinjewadi,17.9,High,Partner E,55,68,98.82,Delayed,13
+PUN10430,2026-01-09 00:00:00,Kothrud,5.9,Medium,Partner A,23,40,65.24,Delayed,17
+PUN10431,2026-01-12 00:00:00,Baner,22.2,High,Partner C,72,96,132.74,Delayed,24
+PUN10432,2026-01-01 00:00:00,Baner,24.1,High,Partner E,68,75,147.19,Delayed,7
+PUN10433,2026-02-27 00:00:00,Hadapsar,12.4,Low,Partner A,41,42,62.44,Delayed,1
+PUN10434,2026-01-01 00:00:00,Hinjewadi,22.2,Medium,Partner A,72,75,128.91,Delayed,3
+PUN10435,2026-02-03 00:00:00,Hinjewadi,1.6,Medium,Partner C,15,11,43.75,Delivered,-4
+PUN10436,2026-02-17 00:00:00,Kothrud,20.8,Medium,Partner B,56,72,111.87,Delayed,16
+PUN10437,2026-03-30 00:00:00,Kharadi,6.9,High,Partner E,28,45,72.52,Delayed,17
+PUN10438,2026-01-01 00:00:00,Baner,22.9,High,Partner C,65,78,153.04,Delayed,13
+PUN10439,2026-01-16 00:00:00,Kharadi,1.5,High,Partner C,15,23,52.56,Delayed,8
+PUN10440,2026-03-02 00:00:00,Hinjewadi,14.6,Medium,Partner B,40,36,94.03,Delivered,-4
+PUN10441,2026-03-05 00:00:00,Kharadi,19.3,Low,Partner E,53,77,97.84,Delayed,24
+PUN10442,2026-03-04 00:00:00,Viman Nagar,7.6,High,Partner C,27,49,85.62,Delayed,22
+PUN10443,2026-03-10 00:00:00,Hadapsar,6,Low,Partner B,26,13,53.16,Delivered,-13
+PUN10444,2026-01-22 00:00:00,Baner,3.5,Medium,Partner E,17,28,46.54,Delayed,11
+PUN10445,2026-03-08 00:00:00,Kothrud,9.2,Low,Partner D,32,45,54.19,Delayed,13
+PUN10446,2026-03-17 00:00:00,Hadapsar,14.7,Medium,Partner A,53,63,96.87,Delayed,10
+PUN10447,2026-01-26 00:00:00,Wakad,4.2,Low,Partner B,19,35,39.91,Delayed,16
+PUN10448,2026-01-16 00:00:00,Viman Nagar,10.4,Medium,Partner A,36,25,72.8,Delivered,-11
+PUN10449,2026-02-20 00:00:00,Kothrud,1.7,High,Partner D,15,10,53.83,Delivered,-5
+PUN10450,2026-03-27 00:00:00,Pimpri-Chinchwad,20.7,Low,Partner C,71,74,91.74,Delayed,3
+PUN10451,2026-02-26 00:00:00,Hadapsar,4.5,Low,Partner C,22,25,46.55,Delayed,3
+PUN10452,2026-01-29 00:00:00,Hinjewadi,8.2,Medium,Partner E,32,10,65.16,Delivered,-22
+PUN10453,2026-03-19 00:00:00,Wakad,1.9,High,Partner B,15,26,54.31,Failed,11
+PUN10454,2026-03-10 00:00:00,Kothrud,11.7,Low,Partner B,39,27,81.23,Delivered,-12
+PUN10455,2026-02-16 00:00:00,Hinjewadi,21.2,Medium,Partner E,69,60,98.99,Delivered,-9
+PUN10456,2026-03-03 00:00:00,Viman Nagar,10.7,Low,Partner A,31,19,70.72,Delivered,-12
+PUN10457,2026-03-10 00:00:00,Pimpri-Chinchwad,5.7,High,Partner C,27,52,64.09,Delayed,25
+PUN10458,2026-03-17 00:00:00,Wakad,19.2,Medium,Partner C,57,53,134.18,Delivered,-4
+PUN10459,2026-01-16 00:00:00,Baner,20,High,Partner B,61,67,148.58,Delayed,6
+PUN10460,2026-03-31 00:00:00,Pimpri-Chinchwad,5.6,High,Partner B,23,22,67.66,Delivered,-1
+PUN10461,2026-03-31 00:00:00,Hinjewadi,19.6,Low,Partner E,64,79,105.58,Delayed,15
+PUN10462,2026-02-17 00:00:00,Hadapsar,23.8,High,Partner D,59,82,134.45,Delayed,23
+PUN10463,2026-03-26 00:00:00,Kharadi,5.4,Low,Partner A,26,10,50.87,Delivered,-16
+PUN10464,2026-02-08 00:00:00,Kothrud,19.6,High,Partner D,65,71,121.37,Delayed,6
+PUN10465,2026-02-02 00:00:00,Wakad,18.2,Medium,Partner D,50,64,101.78,Delayed,14
+PUN10466,2026-01-23 00:00:00,Hinjewadi,12.6,High,Partner B,45,78,96.42,Delayed,33
+PUN10467,2026-01-10 00:00:00,Baner,2.9,Low,Partner B,18,28,34.36,Delayed,10
+PUN10468,2026-03-10 00:00:00,Kharadi,3.3,Low,Partner B,19,15,41.06,Delivered,-4
+PUN10469,2026-02-03 00:00:00,Kothrud,21.5,Medium,Partner D,61,46,100.18,Delivered,-15
+PUN10470,2026-02-21 00:00:00,Kothrud,24.8,Medium,Partner A,66,84,149.36,Delayed,18
+PUN10471,2026-01-10 00:00:00,Hinjewadi,17.4,Low,Partner B,49,45,85.15,Delivered,-4
+PUN10472,2026-01-19 00:00:00,Baner,12,Medium,Partner C,38,47,77.97,Delayed,9
+PUN10473,2026-02-27 00:00:00,Viman Nagar,16.7,Low,Partner A,58,56,101.64,Delivered,-2
+PUN10474,2026-01-01 00:00:00,Kharadi,15.5,Medium,Partner C,42,34,119.98,Delivered,-8
+PUN10475,2026-03-10 00:00:00,Viman Nagar,10.5,High,Partner A,40,62,96.92,Delayed,22
+PUN10476,2026-01-04 00:00:00,Wakad,3,Medium,Partner B,17,28,45.69,Delayed,11
+PUN10477,2026-01-16 00:00:00,Hinjewadi,20.8,Low,Partner E,62,57,96.55,Delivered,-5
+PUN10478,2026-01-24 00:00:00,Kharadi,10.2,Medium,Partner B,39,53,87.69,Delayed,14
+PUN10479,2026-03-21 00:00:00,Wakad,20.7,Low,Partner D,70,54,110.09,Delivered,-16
+PUN10480,2026-01-02 00:00:00,Pimpri-Chinchwad,7.4,High,Partner D,27,42,69.74,Delayed,15
+PUN10481,2026-02-01 00:00:00,Viman Nagar,1.5,Low,Partner A,15,15,32.73,Delivered,0
+PUN10482,2026-03-25 00:00:00,Pimpri-Chinchwad,5.2,High,Partner D,23,20,71.21,Delivered,-3
+PUN10483,2026-01-24 00:00:00,Pimpri-Chinchwad,12.5,High,Partner B,35,52,113.25,Delayed,17
+PUN10484,2026-01-12 00:00:00,Kharadi,23.7,High,Partner C,64,91,170,Delayed,27
+PUN10485,2026-02-19 00:00:00,Kothrud,3.9,Medium,Partner B,20,24,55,Delayed,4
+PUN10486,2026-02-04 00:00:00,Wakad,21.6,High,Partner A,62,80,112.64,Delayed,18
+PUN10487,2026-02-02 00:00:00,Pimpri-Chinchwad,13.9,High,Partner D,48,73,90.33,Delayed,25
+PUN10488,2026-02-02 00:00:00,Baner,20.9,Medium,Partner C,60,63,127.43,Delayed,3
+PUN10489,2026-03-02 00:00:00,Hadapsar,8.5,Medium,Partner E,31,35,71.79,Delayed,4
+PUN10490,2026-02-20 00:00:00,Viman Nagar,21.2,Medium,Partner C,62,56,122.87,Delivered,-6
+PUN10491,2026-02-12 00:00:00,Viman Nagar,19.7,Medium,Partner C,64,72,113.64,Delayed,8
+PUN10492,2026-01-12 00:00:00,Baner,6.9,Medium,Partner B,30,34,63.14,Delayed,4
+PUN10493,2026-03-08 00:00:00,Kharadi,4.6,Medium,Partner E,22,36,55.35,Delayed,14
+PUN10494,2026-03-06 00:00:00,Kharadi,21.9,Low,Partner A,71,78,90.81,Delayed,7
+PUN10495,2026-02-02 00:00:00,Kharadi,24.1,Low,Partner A,65,74,113.01,Delayed,9
+PUN10496,2026-02-09 00:00:00,Wakad,2.2,Low,Partner C,16,10,34.45,Delivered,-6
+PUN10497,2026-03-15 00:00:00,Hinjewadi,18.7,Medium,Partner C,54,36,124.86,Delivered,-18
+PUN10498,2026-02-12 00:00:00,Pimpri-Chinchwad,22.9,Low,Partner D,65,74,103.67,Delayed,9
+PUN10499,2026-02-13 00:00:00,Kothrud,21.6,Medium,Partner E,69,82,129.33,Delayed,13
+PUN10500,2026-01-29 00:00:00,Hadapsar,24.2,Medium,Partner C,80,80,150.82,Delivered,0
+PUN10501,2026-01-13 00:00:00,Hinjewadi,19.4,High,Partner D,51,76,124.76,Delayed,25
+PUN10502,2026-01-12 00:00:00,Hinjewadi,11.9,Low,Partner E,41,24,61.51,Delivered,-17
+PUN10503,2026-02-15 00:00:00,Baner,8.8,Low,Partner A,33,45,61.28,Delayed,12
+PUN10504,2026-01-02 00:00:00,Wakad,9,High,Partner D,29,43,78.67,Delayed,14
+PUN10505,2026-02-04 00:00:00,Viman Nagar,18.5,Medium,Partner E,51,49,133.5,Delivered,-2
+PUN10506,2026-03-28 00:00:00,Viman Nagar,19,Low,Partner D,54,47,87.92,Delivered,-7
+PUN10507,2026-03-22 00:00:00,Baner,6.2,High,Partner C,23,38,73.71,Delayed,15
+PUN10508,2026-03-31 00:00:00,Wakad,21.9,High,Partner B,59,77,113.59,Delayed,18
+PUN10509,2026-01-08 00:00:00,Baner,18.3,Medium,Partner A,51,60,110.31,Delayed,9
+PUN10510,2026-01-26 00:00:00,Viman Nagar,14.7,Medium,Partner C,44,47,99.46,Delayed,3
+PUN10511,2026-03-15 00:00:00,Hinjewadi,12.6,High,Partner C,45,65,92.19,Delayed,20
+PUN10512,2026-03-31 00:00:00,Kothrud,14.3,Medium,Partner E,47,55,94.17,Delayed,8
+PUN10513,2026-02-03 00:00:00,Pimpri-Chinchwad,5.2,Medium,Partner D,26,26,52.73,Failed,0
+PUN10514,2026-01-07 00:00:00,Kharadi,6.3,High,Partner A,25,33,68.69,Delayed,8
+PUN10515,2026-03-09 00:00:00,Wakad,3.6,Medium,Partner C,20,35,51.39,Delayed,15
+PUN10516,2026-02-27 00:00:00,Pimpri-Chinchwad,5.1,Medium,Partner E,25,39,54.15,Delayed,14
+PUN10517,2026-03-16 00:00:00,Hadapsar,12.2,Medium,Partner A,43,52,99.04,Delayed,9
+PUN10518,2026-01-29 00:00:00,Hadapsar,14,High,Partner D,44,73,108.99,Delayed,29
+PUN10519,2026-02-05 00:00:00,Hinjewadi,1.9,Medium,Partner C,15,10,42.78,Delivered,-5
+PUN10520,2026-03-30 00:00:00,Baner,20.2,Medium,Partner C,55,56,97.56,Delayed,1
+PUN10521,2026-01-21 00:00:00,Baner,8.4,Medium,Partner C,30,24,70.69,Delivered,-6
+PUN10522,2026-02-05 00:00:00,Viman Nagar,22.9,Low,Partner A,68,95,137.48,Delayed,27
+PUN10523,2026-01-10 00:00:00,Hinjewadi,24.2,Medium,Partner A,72,89,123.67,Delayed,17
+PUN10524,2026-03-14 00:00:00,Viman Nagar,5.9,High,Partner A,22,39,74.6,Delayed,17
+PUN10525,2026-01-24 00:00:00,Viman Nagar,12.4,Medium,Partner A,47,64,80.01,Delayed,17
+PUN10526,2026-03-05 00:00:00,Hadapsar,1.5,Low,Partner E,15,28,32.59,Delayed,13
+PUN10527,2026-02-18 00:00:00,Viman Nagar,15.6,High,Partner B,49,80,95.13,Delayed,31
+PUN10528,2026-02-05 00:00:00,Pimpri-Chinchwad,15.8,Low,Partner E,56,67,106.61,Delayed,11
+PUN10529,2026-03-23 00:00:00,Kharadi,7.3,High,Partner C,28,43,76.01,Delayed,15
+PUN10530,2026-01-24 00:00:00,Viman Nagar,14.6,Low,Partner E,54,48,79.62,Delivered,-6
+PUN10531,2026-01-23 00:00:00,Hadapsar,6.8,Medium,Partner D,27,23,59.91,Delivered,-4
+PUN10532,2026-03-03 00:00:00,Kharadi,5.3,Low,Partner A,21,27,46.62,Delayed,6
+PUN10533,2026-02-06 00:00:00,Baner,16.8,High,Partner D,56,72,137.36,Delayed,16
+PUN10534,2026-01-12 00:00:00,Wakad,9.2,Medium,Partner D,35,38,67.67,Delayed,3
+PUN10535,2026-02-24 00:00:00,Kothrud,15.4,Low,Partner C,53,47,75.17,Delivered,-6
+PUN10536,2026-01-13 00:00:00,Viman Nagar,11.7,Medium,Partner A,45,70,87.21,Delayed,25
+PUN10537,2026-01-23 00:00:00,Pimpri-Chinchwad,24.6,Low,Partner D,78,89,128.85,Delayed,11
+PUN10538,2026-03-30 00:00:00,Kharadi,5,Low,Partner C,23,45,46.55,Delayed,22
+PUN10539,2026-01-30 00:00:00,Wakad,12.4,High,Partner A,45,69,102.87,Delayed,24
+PUN10540,2026-01-17 00:00:00,Hadapsar,17.5,Medium,Partner B,57,66,99.19,Delayed,9
+PUN10541,2026-03-03 00:00:00,Wakad,10.8,High,Partner C,36,54,101.99,Delayed,18
+PUN10542,2026-03-25 00:00:00,Kothrud,24.4,Medium,Partner E,80,76,134.78,Delivered,-4
+PUN10543,2026-03-30 00:00:00,Pimpri-Chinchwad,18.5,Medium,Partner A,51,44,96.47,Delivered,-7
+PUN10544,2026-03-27 00:00:00,Wakad,16.9,Low,Partner D,56,62,107.06,Delayed,6
+PUN10545,2026-01-13 00:00:00,Pimpri-Chinchwad,19.3,Low,Partner D,66,55,113.93,Delivered,-11
+PUN10546,2026-02-28 00:00:00,Kharadi,23.9,High,Partner E,75,96,135.57,Delayed,21
+PUN10547,2026-01-19 00:00:00,Wakad,22.8,High,Partner E,71,102,148.83,Delayed,31
+PUN10548,2026-02-18 00:00:00,Pimpri-Chinchwad,18.5,Medium,Partner D,61,61,100.67,Delivered,0
+PUN10549,2026-01-12 00:00:00,Wakad,19.1,Medium,Partner A,57,89,113.54,Delayed,32
+PUN10550,2026-03-02 00:00:00,Wakad,4.9,Medium,Partner C,24,20,60.72,Delivered,-4
+PUN10551,2026-01-19 00:00:00,Hinjewadi,3.9,High,Partner E,19,49,58,Delayed,30
+PUN10552,2026-03-17 00:00:00,Viman Nagar,14.9,Medium,Partner E,42,55,94.1,Delayed,13
+PUN10553,2026-01-09 00:00:00,Hadapsar,1.9,Medium,Partner E,15,37,44.6,Delayed,22
+PUN10554,2026-03-12 00:00:00,Kothrud,12.8,High,Partner B,42,47,114.42,Delayed,5
+PUN10555,2026-01-28 00:00:00,Hadapsar,6.4,Low,Partner A,26,54,51.46,Failed,28
+PUN10556,2026-03-19 00:00:00,Hinjewadi,9.6,Low,Partner A,37,35,65.97,Delivered,-2
+PUN10557,2026-02-21 00:00:00,Hinjewadi,19.7,Medium,Partner A,57,73,122.28,Delayed,16
+PUN10558,2026-03-24 00:00:00,Kharadi,23.6,High,Partner A,69,104,170.81,Failed,35
+PUN10559,2026-01-16 00:00:00,Hinjewadi,3.2,Low,Partner A,16,10,41.47,Delivered,-6
+PUN10560,2026-03-10 00:00:00,Viman Nagar,14.1,Medium,Partner D,44,62,83.31,Delayed,18
+PUN10561,2026-01-12 00:00:00,Hinjewadi,22.2,Medium,Partner E,69,68,125.84,Delivered,-1
+PUN10562,2026-01-25 00:00:00,Wakad,3.4,Medium,Partner D,17,42,49.14,Delayed,25
+PUN10563,2026-02-21 00:00:00,Hadapsar,20.9,Medium,Partner B,58,57,138.93,Delivered,-1
+PUN10564,2026-03-26 00:00:00,Baner,9.9,Medium,Partner C,32,40,79.62,Delayed,8
+PUN10565,2026-02-22 00:00:00,Kothrud,9.1,Medium,Partner E,29,41,77.18,Delayed,12
+PUN10566,2026-01-23 00:00:00,Hinjewadi,24.5,Medium,Partner B,71,88,169.64,Delayed,17
+PUN10567,2026-01-16 00:00:00,Hadapsar,6.2,Medium,Partner D,24,56,54.76,Delayed,32
+PUN10568,2026-02-26 00:00:00,Kharadi,17.8,Medium,Partner C,59,62,98.32,Delayed,3
+PUN10569,2026-02-08 00:00:00,Hinjewadi,20.8,High,Partner B,69,101,128.61,Delayed,32
+PUN10570,2026-02-22 00:00:00,Viman Nagar,2.5,Low,Partner C,16,40,34.67,Delayed,24
+PUN10571,2026-02-11 00:00:00,Hinjewadi,17.3,High,Partner B,62,82,97.84,Delayed,20
+PUN10572,2026-02-27 00:00:00,Hinjewadi,23.9,High,Partner D,69,80,122.18,Delayed,11
+PUN10573,2026-02-08 00:00:00,Pimpri-Chinchwad,4.4,Medium,Partner C,21,10,55.69,Delivered,-11
+PUN10574,2026-01-14 00:00:00,Pimpri-Chinchwad,22.6,Medium,Partner B,78,109,152.48,Delayed,31
+PUN10575,2026-01-05 00:00:00,Hinjewadi,15.5,Medium,Partner D,45,50,101.43,Delayed,5
+PUN10576,2026-02-04 00:00:00,Kharadi,16,Low,Partner E,57,45,94.57,Delivered,-12
+PUN10577,2026-03-28 00:00:00,Pimpri-Chinchwad,15.9,Medium,Partner D,42,34,92.84,Delivered,-8
+PUN10578,2026-03-16 00:00:00,Hinjewadi,8.5,Low,Partner D,31,19,66.82,Delivered,-12
+PUN10579,2026-01-18 00:00:00,Kothrud,23.5,Medium,Partner E,59,78,149.67,Delayed,19
+PUN10580,2026-03-17 00:00:00,Hadapsar,23.8,High,Partner D,75,106,151.41,Delayed,31
+PUN10581,2026-01-09 00:00:00,Pimpri-Chinchwad,16.2,Medium,Partner E,52,68,92.21,Delayed,16
+PUN10582,2026-03-15 00:00:00,Pimpri-Chinchwad,19.9,High,Partner E,64,84,109.53,Delayed,20
+PUN10583,2026-02-27 00:00:00,Viman Nagar,15.9,Medium,Partner E,48,41,85.25,Delivered,-7
+PUN10584,2026-01-17 00:00:00,Hinjewadi,12.9,High,Partner B,41,50,102.81,Delayed,9
+PUN10585,2026-01-07 00:00:00,Hinjewadi,17,Medium,Partner C,45,40,121.06,Delivered,-5
+PUN10586,2026-02-15 00:00:00,Hinjewadi,14.5,Low,Partner B,44,51,99.61,Delayed,7
+PUN10587,2026-01-13 00:00:00,Hinjewadi,15.5,Medium,Partner E,55,50,99.47,Delivered,-5
+PUN10588,2026-02-09 00:00:00,Pimpri-Chinchwad,19.9,Low,Partner C,57,48,123.72,Delivered,-9
+PUN10589,2026-02-11 00:00:00,Wakad,12.8,Medium,Partner C,46,52,103.7,Delayed,6
+PUN10590,2026-01-09 00:00:00,Wakad,2.5,High,Partner E,17,15,54.22,Delivered,-2
+PUN10591,2026-02-19 00:00:00,Baner,5.4,Low,Partner C,23,24,46.57,Delayed,1
+PUN10592,2026-01-27 00:00:00,Hinjewadi,11.8,Medium,Partner C,41,48,97.88,Delayed,7
+PUN10593,2026-03-07 00:00:00,Baner,18.5,High,Partner B,49,81,116.14,Delayed,32
+PUN10594,2026-01-05 00:00:00,Kothrud,15.4,High,Partner C,42,50,126.38,Delayed,8
+PUN10595,2026-01-29 00:00:00,Baner,16.8,Medium,Partner E,44,36,126.6,Delivered,-8
+PUN10596,2026-02-06 00:00:00,Hadapsar,12.8,Medium,Partner A,43,47,94.58,Delayed,4
+PUN10597,2026-02-07 00:00:00,Wakad,16,Medium,Partner A,49,44,115.68,Failed,-5
+PUN10598,2026-03-24 00:00:00,Wakad,9.2,Medium,Partner A,33,41,79.84,Delayed,8
+PUN10599,2026-01-08 00:00:00,Hinjewadi,12.5,High,Partner E,42,38,104.36,Delivered,-4
+PUN10600,2026-03-06 00:00:00,Pimpri-Chinchwad,19,High,Partner A,55,66,116.58,Delayed,11
+PUN10601,2026-03-27 00:00:00,Hinjewadi,22,High,Partner B,69,76,114.14,Delayed,7
+PUN10602,2026-01-17 00:00:00,Kothrud,11.7,High,Partner E,42,67,90.13,Delayed,25
+PUN10603,2026-03-12 00:00:00,Viman Nagar,2.5,Low,Partner E,15,10,36.67,Delivered,-5
+PUN10604,2026-03-30 00:00:00,Kothrud,5.3,High,Partner E,22,19,62.26,Delivered,-3
+PUN10605,2026-02-14 00:00:00,Hadapsar,2,High,Partner C,15,31,51.06,Delayed,16
+PUN10606,2026-01-04 00:00:00,Hinjewadi,16.9,Low,Partner C,50,54,81.6,Delayed,4
+PUN10607,2026-02-05 00:00:00,Hinjewadi,9.3,High,Partner C,35,50,89.54,Delayed,15
+PUN10608,2026-03-11 00:00:00,Kothrud,14.2,Medium,Partner D,43,44,112.13,Delayed,1
+PUN10609,2026-01-31 00:00:00,Kothrud,13.1,Medium,Partner B,41,41,106.5,Delivered,0
+PUN10610,2026-01-19 00:00:00,Kothrud,3.4,High,Partner E,17,36,59.4,Delayed,19
+PUN10611,2026-03-02 00:00:00,Wakad,11,Medium,Partner E,35,32,91.91,Delivered,-3
+PUN10612,2026-02-23 00:00:00,Baner,6.7,Low,Partner C,27,23,57.44,Delivered,-4
+PUN10613,2026-02-08 00:00:00,Baner,11.3,Medium,Partner E,37,54,83.05,Delayed,17
+PUN10614,2026-03-15 00:00:00,Hinjewadi,6.3,Medium,Partner E,27,19,62.92,Delivered,-8
+PUN10615,2026-03-31 00:00:00,Wakad,21.3,High,Partner A,71,88,116.21,Delayed,17
+PUN10616,2026-01-19 00:00:00,Kothrud,5.6,Medium,Partner E,24,11,64.93,Delivered,-13
+PUN10617,2026-02-08 00:00:00,Hinjewadi,24.1,Medium,Partner D,76,87,128.5,Delayed,11
+PUN10618,2026-03-08 00:00:00,Wakad,11.3,High,Partner C,36,42,91.5,Delayed,6
+PUN10619,2026-02-14 00:00:00,Hadapsar,21.4,Medium,Partner B,62,82,135.13,Delayed,20
+PUN10620,2026-01-13 00:00:00,Viman Nagar,16.3,Medium,Partner B,54,44,97.51,Delivered,-10
+PUN10621,2026-02-27 00:00:00,Wakad,18.8,Medium,Partner A,55,68,103.35,Delayed,13
+PUN10622,2026-01-20 00:00:00,Kharadi,19.5,High,Partner B,60,93,134.26,Delayed,33
+PUN10623,2026-03-13 00:00:00,Hinjewadi,13.4,Medium,Partner B,39,35,76.04,Delivered,-4
+PUN10624,2026-03-02 00:00:00,Pimpri-Chinchwad,14.3,Medium,Partner C,47,45,103.67,Delivered,-2
+PUN10625,2026-02-08 00:00:00,Baner,13.6,Low,Partner C,49,38,83.28,Delivered,-11
+PUN10626,2026-01-01 00:00:00,Kharadi,15.3,Low,Partner D,54,48,94.07,Delivered,-6
+PUN10627,2026-01-03 00:00:00,Kothrud,2.2,Low,Partner A,16,22,35.08,Delayed,6
+PUN10628,2026-03-18 00:00:00,Viman Nagar,10.8,Low,Partner B,40,33,71.63,Delivered,-7
+PUN10629,2026-03-03 00:00:00,Pimpri-Chinchwad,15.7,Medium,Partner D,50,45,104.96,Delivered,-5
+PUN10630,2026-03-04 00:00:00,Hadapsar,15.5,High,Partner A,50,44,118,Delivered,-6
+PUN10631,2026-01-25 00:00:00,Pimpri-Chinchwad,20.1,Medium,Partner B,53,80,133.14,Delayed,27
+PUN10632,2026-02-25 00:00:00,Viman Nagar,16.9,High,Partner B,51,89,126.43,Delayed,38
+PUN10633,2026-02-02 00:00:00,Pimpri-Chinchwad,24.8,High,Partner C,71,96,173.32,Delayed,25
+PUN10634,2026-02-07 00:00:00,Viman Nagar,8.2,High,Partner E,34,42,73.48,Delayed,8
+PUN10635,2026-01-06 00:00:00,Wakad,9.9,Medium,Partner A,34,51,74.63,Delayed,17
+PUN10636,2026-02-27 00:00:00,Hinjewadi,10.5,Medium,Partner B,37,56,91.38,Delayed,19
+PUN10637,2026-02-13 00:00:00,Pimpri-Chinchwad,12.4,Medium,Partner A,41,46,84.49,Delayed,5
+PUN10638,2026-02-14 00:00:00,Pimpri-Chinchwad,21.1,Low,Partner D,66,66,94.89,Delivered,0
+PUN10639,2026-02-01 00:00:00,Hinjewadi,7,Medium,Partner D,29,52,65.2,Delayed,23
+PUN10640,2026-02-14 00:00:00,Viman Nagar,19.7,High,Partner E,54,52,109.49,Delivered,-2
+PUN10641,2026-03-02 00:00:00,Kothrud,11,High,Partner B,38,68,83.58,Delayed,30
+PUN10642,2026-02-16 00:00:00,Hinjewadi,15.6,Low,Partner C,54,50,110.73,Delivered,-4
+PUN10643,2026-01-21 00:00:00,Viman Nagar,16.4,Medium,Partner B,50,45,106.4,Delivered,-5
+PUN10644,2026-03-21 00:00:00,Hinjewadi,10.3,High,Partner A,33,39,83.21,Delayed,6
+PUN10645,2026-03-26 00:00:00,Kothrud,13.5,Low,Partner D,46,36,99.07,Delivered,-10
+PUN10646,2026-03-16 00:00:00,Hadapsar,11.2,Medium,Partner A,42,35,95.66,Delivered,-7
+PUN10647,2026-02-05 00:00:00,Kharadi,3.1,High,Partner E,16,55,57.72,Delayed,39
+PUN10648,2026-01-19 00:00:00,Viman Nagar,11.8,Medium,Partner D,43,57,78.08,Delayed,14
+PUN10649,2026-01-20 00:00:00,Baner,3.8,Low,Partner C,21,34,44.36,Delayed,13
+PUN10650,2026-02-26 00:00:00,Baner,11,Medium,Partner D,37,52,87.68,Delayed,15
+PUN10651,2026-01-18 00:00:00,Viman Nagar,15.4,High,Partner B,56,75,117.65,Delayed,19
+PUN10652,2026-02-16 00:00:00,Wakad,15.1,Medium,Partner B,52,61,114.02,Delayed,9
+PUN10653,2026-02-18 00:00:00,Hadapsar,17.1,Low,Partner D,57,52,105.77,Delivered,-5
+PUN10654,2026-01-14 00:00:00,Wakad,3.7,Medium,Partner E,20,24,48.73,Delayed,4
+PUN10655,2026-01-15 00:00:00,Kharadi,16.8,Medium,Partner B,46,37,114.54,Delivered,-9
+PUN10656,2026-01-31 00:00:00,Baner,8.8,Medium,Partner B,30,51,68.13,Delayed,21
+PUN10657,2026-01-01 00:00:00,Kothrud,10.9,High,Partner C,37,33,98.39,Delivered,-4
+PUN10658,2026-02-23 00:00:00,Viman Nagar,21.7,Low,Partner D,59,46,123.72,Delivered,-13
+PUN10659,2026-01-03 00:00:00,Kharadi,1.7,High,Partner B,15,57,50.43,Delayed,42
+PUN10660,2026-01-16 00:00:00,Pimpri-Chinchwad,15.3,Low,Partner E,54,56,90.52,Delayed,2
+PUN10661,2026-03-28 00:00:00,Pimpri-Chinchwad,15.6,Medium,Partner A,54,64,95.19,Delayed,10
+PUN10662,2026-02-26 00:00:00,Hinjewadi,10.8,Low,Partner D,38,46,66.27,Delayed,8
+PUN10663,2026-03-16 00:00:00,Baner,7.1,Medium,Partner C,30,20,66.99,Delivered,-10
+PUN10664,2026-01-12 00:00:00,Hadapsar,7,Medium,Partner B,29,20,61.64,Delivered,-9
+PUN10665,2026-03-15 00:00:00,Baner,22.3,Medium,Partner E,64,67,145.21,Delayed,3
+PUN10666,2026-01-16 00:00:00,Hadapsar,11.9,Low,Partner D,36,25,62.81,Delivered,-11
+PUN10667,2026-03-13 00:00:00,Hadapsar,9.3,Medium,Partner E,33,40,78.25,Delayed,7
+PUN10668,2026-03-17 00:00:00,Viman Nagar,12,Low,Partner E,43,49,85.28,Delayed,6
+PUN10669,2026-01-24 00:00:00,Hadapsar,17.2,High,Partner C,52,87,125.53,Delayed,35
+PUN10670,2026-01-28 00:00:00,Wakad,4.9,High,Partner D,23,51,65.79,Delayed,28
+PUN10671,2026-01-08 00:00:00,Pimpri-Chinchwad,12.1,Medium,Partner B,35,31,100.05,Delivered,-4
+PUN10672,2026-02-05 00:00:00,Kharadi,15.3,Medium,Partner C,52,56,92.37,Delayed,4
+PUN10673,2026-03-31 00:00:00,Kothrud,23.8,Medium,Partner B,77,77,107.54,Delivered,0
+PUN10674,2026-01-08 00:00:00,Baner,7.4,Low,Partner A,30,18,55.19,Delivered,-12
+PUN10675,2026-02-27 00:00:00,Kothrud,9.9,Medium,Partner E,39,32,65.52,Delivered,-7
+PUN10676,2026-03-01 00:00:00,Kharadi,10.4,High,Partner A,39,77,101,Delayed,38
+PUN10677,2026-02-19 00:00:00,Hinjewadi,15.7,Medium,Partner E,56,64,90.34,Delayed,8
+PUN10678,2026-01-28 00:00:00,Kharadi,9.9,Low,Partner C,39,36,74.23,Delivered,-3
+PUN10679,2026-02-10 00:00:00,Baner,14,High,Partner B,49,73,114.11,Delayed,24
+PUN10680,2026-03-05 00:00:00,Pimpri-Chinchwad,19.9,Medium,Partner B,63,77,105.53,Delayed,14
+PUN10681,2026-01-27 00:00:00,Kothrud,18.1,High,Partner C,46,77,127.41,Delayed,31
+PUN10682,2026-03-04 00:00:00,Kothrud,12,Medium,Partner D,40,39,72.44,Delivered,-1
+PUN10683,2026-01-17 00:00:00,Viman Nagar,21.8,Medium,Partner A,66,79,126.75,Failed,13
+PUN10684,2026-03-14 00:00:00,Viman Nagar,14.6,Low,Partner A,44,33,69.33,Delivered,-11
+PUN10685,2026-02-02 00:00:00,Kharadi,14.2,Low,Partner B,43,41,100.3,Delivered,-2
+PUN10686,2026-03-25 00:00:00,Kharadi,2.3,High,Partner B,17,36,57.51,Delayed,19
+PUN10687,2026-03-18 00:00:00,Hinjewadi,24.7,Low,Partner B,81,83,112.83,Delayed,2
+PUN10688,2026-01-29 00:00:00,Hadapsar,4.4,High,Partner C,23,42,60.49,Delayed,19
+PUN10689,2026-01-13 00:00:00,Baner,6.9,Medium,Partner D,27,45,68.7,Delayed,18
+PUN10690,2026-02-15 00:00:00,Viman Nagar,2.7,Low,Partner A,15,10,34.81,Delivered,-5
+PUN10691,2026-02-04 00:00:00,Baner,16.5,Low,Partner E,44,46,111.42,Delayed,2
+PUN10692,2026-01-06 00:00:00,Hinjewadi,6.8,Low,Partner C,26,17,55.16,Delivered,-9
+PUN10693,2026-03-23 00:00:00,Viman Nagar,5.7,High,Partner A,21,74,67.1,Delayed,53
+PUN10694,2026-03-10 00:00:00,Viman Nagar,3.6,Medium,Partner D,17,14,53.29,Delivered,-3
+PUN10695,2026-02-16 00:00:00,Hadapsar,3.9,Medium,Partner C,21,21,51.51,Delivered,0
+PUN10696,2026-01-25 00:00:00,Baner,15.2,Medium,Partner A,51,70,115.24,Delayed,19
+PUN10697,2026-03-07 00:00:00,Pimpri-Chinchwad,17.7,Low,Partner C,51,46,119.16,Delivered,-5
+PUN10698,2026-01-10 00:00:00,Baner,10.8,Medium,Partner A,33,52,71.87,Delayed,19
+PUN10699,2026-02-25 00:00:00,Baner,12.8,Low,Partner A,42,44,63.47,Delayed,2
+PUN10700,2026-01-30 00:00:00,Hadapsar,17.6,High,Partner D,45,58,141.09,Delayed,13
+PUN10701,2026-01-05 00:00:00,Viman Nagar,1.9,Medium,Partner E,16,15,45,Failed,-1
+PUN10702,2026-02-02 00:00:00,Hinjewadi,9.1,Medium,Partner D,32,31,63.56,Failed,-1
+PUN10703,2026-03-06 00:00:00,Baner,24.4,Medium,Partner A,69,72,159.02,Delayed,3
+PUN10704,2026-01-18 00:00:00,Kothrud,15.1,Medium,Partner C,46,52,97.58,Delayed,6
+PUN10705,2026-02-18 00:00:00,Pimpri-Chinchwad,7.5,High,Partner D,26,34,72.36,Delayed,8
+PUN10706,2026-01-11 00:00:00,Pimpri-Chinchwad,13.8,Medium,Partner E,46,53,106.72,Delayed,7
+PUN10707,2026-03-26 00:00:00,Hadapsar,9.6,Low,Partner A,36,23,58.52,Delivered,-13
+PUN10708,2026-01-26 00:00:00,Wakad,14,Medium,Partner D,47,64,110.16,Delayed,17
+PUN10709,2026-03-04 00:00:00,Hinjewadi,4.5,Low,Partner D,20,31,40.81,Delayed,11
+PUN10710,2026-03-30 00:00:00,Kothrud,4.6,Low,Partner D,22,14,45.86,Delivered,-8
+PUN10711,2026-03-27 00:00:00,Baner,4.9,High,Partner D,23,32,62.43,Delayed,9
+PUN10712,2026-02-28 00:00:00,Wakad,23.6,High,Partner C,78,98,147.99,Delayed,20
+PUN10713,2026-01-27 00:00:00,Hinjewadi,18.7,High,Partner E,54,87,133.08,Delayed,33
+PUN10714,2026-02-18 00:00:00,Hadapsar,5.3,Medium,Partner E,23,49,53.42,Delayed,26
+PUN10715,2026-03-18 00:00:00,Wakad,5.9,Medium,Partner A,25,16,60.38,Failed,-9
+PUN10716,2026-02-02 00:00:00,Viman Nagar,18.7,Low,Partner B,59,71,103.03,Delayed,12
+PUN10717,2026-01-01 00:00:00,Kharadi,5.2,Low,Partner C,23,22,41.52,Delivered,-1
+PUN10718,2026-01-21 00:00:00,Wakad,7,High,Partner A,27,44,80.32,Delayed,17
+PUN10719,2026-02-24 00:00:00,Kharadi,24.1,Medium,Partner A,70,84,127.52,Delayed,14
+PUN10720,2026-01-06 00:00:00,Pimpri-Chinchwad,7.5,High,Partner D,31,43,78.27,Delayed,12
+PUN10721,2026-03-22 00:00:00,Kothrud,17,High,Partner B,52,83,117.88,Delayed,31
+PUN10722,2026-03-10 00:00:00,Hinjewadi,24.5,Low,Partner B,82,99,129.94,Delayed,17
+PUN10723,2026-01-05 00:00:00,Kothrud,10.3,Medium,Partner C,36,62,68.66,Delayed,26
+PUN10724,2026-01-03 00:00:00,Kothrud,1.9,Medium,Partner B,16,10,42.71,Delivered,-6
+PUN10725,2026-02-22 00:00:00,Baner,7.2,Low,Partner A,30,27,54.74,Delivered,-3
+PUN10726,2026-01-23 00:00:00,Hadapsar,21,High,Partner B,60,55,146.52,Delivered,-5
+PUN10727,2026-02-22 00:00:00,Wakad,21.8,Medium,Partner B,72,71,146.18,Failed,-1
+PUN10728,2026-02-06 00:00:00,Hinjewadi,19.6,Low,Partner E,51,22,110.5,Delivered,-29
+PUN10729,2026-03-15 00:00:00,Pimpri-Chinchwad,4.2,Medium,Partner A,22,35,48.51,Delayed,13
+PUN10730,2026-03-15 00:00:00,Viman Nagar,20.2,High,Partner B,63,84,117.56,Delayed,21
+PUN10731,2026-03-24 00:00:00,Hadapsar,23.1,Low,Partner B,57,52,103.82,Failed,-5
+PUN10732,2026-01-17 00:00:00,Hadapsar,15.6,High,Partner D,51,60,96.66,Failed,9
+PUN10733,2026-03-26 00:00:00,Hinjewadi,23.6,Low,Partner B,80,84,117.39,Delayed,4
+PUN10734,2026-03-19 00:00:00,Hadapsar,20.9,High,Partner B,53,59,119.69,Delayed,6
+PUN10735,2026-03-14 00:00:00,Baner,17.2,High,Partner E,54,59,105.99,Delayed,5
+PUN10736,2026-01-01 00:00:00,Hadapsar,15.1,Medium,Partner A,51,45,82.36,Delivered,-6
+PUN10737,2026-02-20 00:00:00,Pimpri-Chinchwad,9.7,Medium,Partner C,37,43,64.53,Delayed,6
+PUN10738,2026-02-14 00:00:00,Pimpri-Chinchwad,5.2,High,Partner A,23,34,61.94,Delayed,11
+PUN10739,2026-03-18 00:00:00,Baner,15.7,Medium,Partner D,45,48,88.86,Delayed,3
+PUN10740,2026-01-04 00:00:00,Wakad,9,High,Partner A,28,52,81.7,Delayed,24
+PUN10741,2026-03-03 00:00:00,Wakad,21.9,Low,Partner B,66,78,118.65,Delayed,12
+PUN10742,2026-03-06 00:00:00,Kothrud,24.8,High,Partner D,71,106,128.12,Delayed,35
+PUN10743,2026-02-01 00:00:00,Pimpri-Chinchwad,19.2,High,Partner A,67,86,122.99,Delayed,19
+PUN10744,2026-02-03 00:00:00,Baner,3.6,High,Partner D,17,39,58.88,Delayed,22
+PUN10745,2026-03-13 00:00:00,Viman Nagar,8.3,Low,Partner C,32,34,53.71,Delayed,2
+PUN10746,2026-02-08 00:00:00,Wakad,4.1,Medium,Partner A,18,10,47.37,Delivered,-8
+PUN10747,2026-01-26 00:00:00,Hadapsar,16.8,Medium,Partner B,46,50,105.01,Delayed,4
+PUN10748,2026-02-03 00:00:00,Hinjewadi,19.5,Medium,Partner D,58,62,126.93,Delayed,4
+PUN10749,2026-02-23 00:00:00,Hinjewadi,23.3,Medium,Partner E,67,69,118.08,Delayed,2
+PUN10750,2026-01-03 00:00:00,Kharadi,11.8,Low,Partner D,42,42,64.29,Delivered,0
+PUN10751,2026-02-19 00:00:00,Pimpri-Chinchwad,22.7,High,Partner E,76,91,163.44,Delayed,15
+PUN10752,2026-01-12 00:00:00,Baner,22.1,Medium,Partner B,68,64,116.5,Delivered,-4
+PUN10753,2026-03-06 00:00:00,Viman Nagar,9,Low,Partner C,37,35,57.03,Delivered,-2
+PUN10754,2026-02-23 00:00:00,Kothrud,21.9,Medium,Partner E,73,73,147.63,Delivered,0
+PUN10755,2026-01-05 00:00:00,Hadapsar,10.3,Medium,Partner C,37,14,86.94,Delivered,-23
+PUN10756,2026-02-26 00:00:00,Baner,8.5,Low,Partner D,34,17,60.03,Delivered,-17
+PUN10757,2026-01-17 00:00:00,Kharadi,16.8,High,Partner B,54,73,115.95,Delayed,19
+PUN10758,2026-02-16 00:00:00,Hinjewadi,9.2,High,Partner E,29,60,77.61,Delayed,31
+PUN10759,2026-01-23 00:00:00,Baner,16.3,Medium,Partner D,55,34,87.09,Delivered,-21
+PUN10760,2026-03-20 00:00:00,Hadapsar,15.8,Low,Partner A,43,33,95.05,Delivered,-10
+PUN10761,2026-03-26 00:00:00,Viman Nagar,14.7,High,Partner D,48,71,92.71,Delayed,23
+PUN10762,2026-01-14 00:00:00,Pimpri-Chinchwad,10.4,Medium,Partner C,38,57,77.88,Delayed,19
+PUN10763,2026-03-07 00:00:00,Viman Nagar,14.4,Medium,Partner B,40,43,112.06,Delayed,3
+PUN10764,2026-03-16 00:00:00,Wakad,15.5,Medium,Partner B,45,45,118.42,Delivered,0
+PUN10765,2026-02-20 00:00:00,Hadapsar,14.3,Medium,Partner D,52,75,86.46,Delayed,23
+PUN10766,2026-02-07 00:00:00,Kharadi,11.9,Medium,Partner A,41,59,89.27,Delayed,18
+PUN10767,2026-03-05 00:00:00,Wakad,1.8,Medium,Partner C,15,33,42.53,Delayed,18
+PUN10768,2026-02-07 00:00:00,Wakad,15.3,Medium,Partner D,51,53,114.39,Delayed,2
+PUN10769,2026-02-19 00:00:00,Wakad,5.5,High,Partner D,24,55,65.23,Delayed,31
+PUN10770,2026-03-23 00:00:00,Baner,16.6,Medium,Partner B,52,37,84.95,Delivered,-15
+PUN10771,2026-01-30 00:00:00,Kharadi,19.3,High,Partner C,67,99,110.74,Delayed,32
+PUN10772,2026-03-20 00:00:00,Hinjewadi,13.3,High,Partner A,46,63,96.52,Delayed,17
+PUN10773,2026-02-20 00:00:00,Viman Nagar,14.2,Medium,Partner B,44,54,88.81,Delayed,10
+PUN10774,2026-03-04 00:00:00,Pimpri-Chinchwad,23.9,Medium,Partner D,77,74,153.98,Delivered,-3
+PUN10775,2026-02-21 00:00:00,Baner,21.4,Medium,Partner B,72,58,135.61,Delivered,-14
+PUN10776,2026-02-07 00:00:00,Hinjewadi,23,Medium,Partner B,59,68,121.22,Delayed,9
+PUN10777,2026-03-29 00:00:00,Viman Nagar,20.6,High,Partner E,55,80,130.37,Failed,25
+PUN10778,2026-03-20 00:00:00,Pimpri-Chinchwad,4.1,Medium,Partner B,19,35,48.28,Delayed,16
+PUN10779,2026-01-30 00:00:00,Kharadi,5,High,Partner B,23,48,71.23,Delayed,25
+PUN10780,2026-02-20 00:00:00,Pimpri-Chinchwad,13.9,Low,Partner C,46,50,99.21,Delayed,4
+PUN10781,2026-03-22 00:00:00,Kharadi,7.3,Low,Partner B,29,18,64.78,Delivered,-11
+PUN10782,2026-01-05 00:00:00,Hadapsar,12.7,Medium,Partner A,47,64,100.68,Delayed,17
+PUN10783,2026-01-29 00:00:00,Pimpri-Chinchwad,10.8,Medium,Partner D,40,36,72.1,Delivered,-4
+PUN10784,2026-01-04 00:00:00,Viman Nagar,14.4,Low,Partner C,41,54,69.86,Delayed,13
+PUN10785,2026-01-10 00:00:00,Viman Nagar,19.1,Medium,Partner B,55,62,119.98,Delayed,7
+PUN10786,2026-02-25 00:00:00,Kharadi,18.3,Medium,Partner A,55,62,131.65,Delayed,7
+PUN10787,2026-01-17 00:00:00,Viman Nagar,13.7,Low,Partner D,43,53,72.17,Delayed,10
+PUN10788,2026-03-15 00:00:00,Kothrud,20.8,High,Partner C,66,96,107.77,Delayed,30
+PUN10789,2026-01-17 00:00:00,Hadapsar,11.6,Low,Partner A,44,53,83.16,Delayed,9
+PUN10790,2026-03-25 00:00:00,Baner,22.6,High,Partner B,62,70,117.14,Delayed,8
+PUN10791,2026-03-29 00:00:00,Pimpri-Chinchwad,3.2,High,Partner E,18,45,57.91,Delayed,27
+PUN10792,2026-03-10 00:00:00,Baner,23.9,High,Partner E,77,85,157.26,Delayed,8
+PUN10793,2026-02-03 00:00:00,Hinjewadi,16.9,Low,Partner C,51,60,85.7,Delayed,9
+PUN10794,2026-01-06 00:00:00,Baner,10.4,High,Partner A,33,34,78.38,Delayed,1
+PUN10795,2026-02-22 00:00:00,Wakad,6.1,Medium,Partner D,25,32,65.04,Delayed,7
+PUN10796,2026-03-07 00:00:00,Viman Nagar,12.8,Medium,Partner A,36,34,93.57,Delivered,-2
+PUN10797,2026-03-18 00:00:00,Baner,6.1,Medium,Partner E,28,46,68.37,Delayed,18
+PUN10798,2026-02-12 00:00:00,Hinjewadi,5.4,High,Partner C,21,52,65.85,Delayed,31
+PUN10799,2026-03-16 00:00:00,Hinjewadi,16,Medium,Partner B,49,59,85.47,Delayed,10
+PUN10800,2026-01-23 00:00:00,Wakad,13.8,High,Partner A,45,65,111.74,Delayed,20
+PUN10801,2026-02-24 00:00:00,Hinjewadi,17.2,Medium,Partner E,61,77,109.03,Delayed,16
+PUN10802,2026-03-21 00:00:00,Kharadi,23.3,High,Partner D,60,91,127.32,Delayed,31
+PUN10803,2026-03-16 00:00:00,Kothrud,14,High,Partner C,40,58,114.36,Delayed,18
+PUN10804,2026-01-16 00:00:00,Kharadi,15.2,Low,Partner B,41,35,78.34,Delivered,-6
+PUN10805,2026-01-08 00:00:00,Viman Nagar,3.6,High,Partner A,18,44,58.15,Delayed,26
+PUN10806,2026-01-04 00:00:00,Viman Nagar,18.4,Low,Partner D,51,29,84.46,Delivered,-22
+PUN10807,2026-01-04 00:00:00,Viman Nagar,10.9,Low,Partner B,39,50,68.58,Delayed,11
+PUN10808,2026-02-25 00:00:00,Hadapsar,24.5,Low,Partner E,64,55,124.16,Delivered,-9
+PUN10809,2026-01-25 00:00:00,Baner,20.8,Medium,Partner E,52,57,124.16,Delayed,5
+PUN10810,2026-03-08 00:00:00,Kothrud,13.8,Medium,Partner D,49,68,100.86,Delayed,19
+PUN10811,2026-03-08 00:00:00,Baner,4.4,Low,Partner E,20,15,48.17,Delivered,-5
+PUN10812,2026-01-27 00:00:00,Kothrud,21.7,Low,Partner C,61,69,97.57,Delayed,8
+PUN10813,2026-02-01 00:00:00,Baner,20.3,High,Partner D,57,89,108.66,Delayed,32
+PUN10814,2026-02-19 00:00:00,Wakad,5.8,High,Partner E,27,46,62.67,Delayed,19
+PUN10815,2026-03-02 00:00:00,Pimpri-Chinchwad,8.4,High,Partner A,28,50,73.22,Delayed,22
+PUN10816,2026-02-20 00:00:00,Kharadi,20.1,High,Partner E,68,85,138.36,Delayed,17
+PUN10817,2026-01-19 00:00:00,Hinjewadi,5.9,High,Partner C,26,45,73.43,Delayed,19
+PUN10818,2026-01-21 00:00:00,Hinjewadi,23.1,Low,Partner B,58,45,139.72,Delivered,-13
+PUN10819,2026-01-05 00:00:00,Kharadi,11.5,Medium,Partner B,44,48,76.51,Delayed,4
+PUN10820,2026-03-23 00:00:00,Wakad,3.5,High,Partner E,18,21,58.18,Delayed,3
+PUN10821,2026-02-11 00:00:00,Kothrud,20.7,Medium,Partner B,53,50,122.1,Delivered,-3
+PUN10822,2026-03-02 00:00:00,Kharadi,10.3,Medium,Partner E,39,23,67.53,Delivered,-16
+PUN10823,2026-01-22 00:00:00,Hadapsar,13.9,Low,Partner C,48,51,87.94,Delayed,3
+PUN10824,2026-01-21 00:00:00,Kothrud,4.1,Medium,Partner B,21,49,57.38,Delayed,28
+PUN10825,2026-03-11 00:00:00,Hinjewadi,1.6,Medium,Partner A,15,18,41.24,Delayed,3
+PUN10826,2026-01-01 00:00:00,Hadapsar,16.5,Medium,Partner E,51,71,115.55,Delayed,20
+PUN10827,2026-01-05 00:00:00,Baner,13.6,Medium,Partner B,48,70,92.8,Delayed,22
+PUN10828,2026-01-12 00:00:00,Hadapsar,15.4,Medium,Partner C,45,39,86.12,Delivered,-6
+PUN10829,2026-03-31 00:00:00,Kothrud,20.2,Low,Partner C,57,45,115,Delivered,-12
+PUN10830,2026-02-15 00:00:00,Wakad,16.7,Low,Partner A,43,55,87.62,Delayed,12
+PUN10831,2026-02-03 00:00:00,Baner,5.6,High,Partner C,22,39,62.28,Delayed,17
+PUN10832,2026-02-18 00:00:00,Kothrud,10,Medium,Partner C,39,32,80.87,Delivered,-7
+PUN10833,2026-03-19 00:00:00,Baner,22.8,Low,Partner B,66,58,142.36,Delivered,-8
+PUN10834,2026-03-31 00:00:00,Hadapsar,19.6,High,Partner E,68,91,120.69,Delayed,23
+PUN10835,2026-02-14 00:00:00,Hinjewadi,14.6,Low,Partner D,45,35,83.05,Delivered,-10
+PUN10836,2026-01-27 00:00:00,Kothrud,7.5,Medium,Partner C,30,10,74.21,Delivered,-20
+PUN10837,2026-03-14 00:00:00,Pimpri-Chinchwad,8.6,Low,Partner C,30,26,68.29,Delivered,-4
+PUN10838,2026-01-26 00:00:00,Wakad,18.7,High,Partner D,54,69,134.52,Delayed,15
+PUN10839,2026-02-16 00:00:00,Pimpri-Chinchwad,21.5,Medium,Partner C,57,65,112.87,Delayed,8
+PUN10840,2026-03-27 00:00:00,Pimpri-Chinchwad,17.3,Low,Partner B,51,66,116.27,Delayed,15
+PUN10841,2026-02-25 00:00:00,Kharadi,20.5,High,Partner B,62,81,114.41,Delayed,19
+PUN10842,2026-03-04 00:00:00,Hadapsar,19.5,Medium,Partner D,68,79,124.06,Delayed,11
+PUN10843,2026-02-17 00:00:00,Kothrud,5,Medium,Partner C,23,44,50.36,Delayed,21
+PUN10844,2026-03-02 00:00:00,Wakad,11.5,Low,Partner C,35,35,78.01,Delivered,0
+PUN10845,2026-03-22 00:00:00,Kothrud,5.1,Medium,Partner E,20,54,53.83,Delayed,34
+PUN10846,2026-01-26 00:00:00,Hadapsar,7,Low,Partner C,25,10,53.87,Delivered,-15
+PUN10847,2026-02-05 00:00:00,Kothrud,21.9,Medium,Partner B,66,63,119.6,Delivered,-3
+PUN10848,2026-01-01 00:00:00,Baner,12.6,High,Partner A,45,70,88.24,Delayed,25
+PUN10849,2026-01-08 00:00:00,Hadapsar,14.1,Medium,Partner A,51,74,99.22,Delayed,23
+PUN10850,2026-02-21 00:00:00,Kothrud,5.7,Low,Partner A,21,19,54.67,Delivered,-2
+PUN10851,2026-03-20 00:00:00,Kharadi,8.8,Low,Partner A,32,20,72.5,Delivered,-12
+PUN10852,2026-02-16 00:00:00,Hinjewadi,6.9,Low,Partner C,27,48,49.02,Delayed,21
+PUN10853,2026-02-25 00:00:00,Kothrud,6.3,Medium,Partner C,27,25,65.2,Delivered,-2
+PUN10854,2026-03-27 00:00:00,Baner,16.5,High,Partner E,52,74,121.9,Delayed,22
+PUN10855,2026-01-14 00:00:00,Wakad,7.5,Low,Partner C,30,46,53.94,Delayed,16
+PUN10856,2026-03-31 00:00:00,Kharadi,16.4,High,Partner A,54,67,94.98,Delayed,13
+PUN10857,2026-01-28 00:00:00,Wakad,2.9,High,Partner D,16,27,58.7,Delayed,11
+PUN10858,2026-03-28 00:00:00,Pimpri-Chinchwad,4.8,Medium,Partner D,23,24,60.75,Delayed,1
+PUN10859,2026-03-19 00:00:00,Kharadi,8,High,Partner B,27,56,81.64,Delayed,29
+PUN10860,2026-03-29 00:00:00,Wakad,15.5,Medium,Partner B,52,73,98.37,Delayed,21
+PUN10861,2026-01-02 00:00:00,Hinjewadi,17.4,Medium,Partner C,52,60,110.04,Delayed,8
+PUN10862,2026-01-26 00:00:00,Baner,11.9,Medium,Partner D,40,71,76.64,Delayed,31
+PUN10863,2026-01-14 00:00:00,Pimpri-Chinchwad,12,Medium,Partner A,45,53,93.52,Delayed,8
+PUN10864,2026-02-28 00:00:00,Hadapsar,18.5,Low,Partner A,63,79,115.02,Delayed,16
+PUN10865,2026-02-25 00:00:00,Wakad,1.9,Medium,Partner A,15,18,41.39,Delayed,3
+PUN10866,2026-01-07 00:00:00,Kharadi,9.5,Medium,Partner C,34,70,84.35,Delayed,36
+PUN10867,2026-01-03 00:00:00,Baner,20.7,Medium,Partner C,67,94,111.03,Delayed,27
+PUN10868,2026-01-23 00:00:00,Kothrud,15.7,Low,Partner E,49,47,110.65,Delivered,-2
+PUN10869,2026-01-18 00:00:00,Hinjewadi,9.4,High,Partner A,37,72,82.2,Delayed,35
+PUN10870,2026-02-07 00:00:00,Baner,22.8,High,Partner A,65,100,123.54,Delayed,35
+PUN10871,2026-01-15 00:00:00,Baner,19.7,Medium,Partner C,69,96,111.42,Delayed,27
+PUN10872,2026-03-05 00:00:00,Hadapsar,7.7,Low,Partner C,33,10,56.57,Delivered,-23
+PUN10873,2026-03-30 00:00:00,Baner,16.7,High,Partner E,56,83,97.99,Delayed,27
+PUN10874,2026-01-28 00:00:00,Hadapsar,15.5,High,Partner E,45,70,113.91,Delayed,25
+PUN10875,2026-03-15 00:00:00,Hinjewadi,10.9,High,Partner B,33,57,93.99,Delayed,24
+PUN10876,2026-02-08 00:00:00,Hinjewadi,10.1,Medium,Partner D,39,50,83.96,Delayed,11
+PUN10877,2026-02-26 00:00:00,Kothrud,9.6,Medium,Partner A,31,42,64.5,Delayed,11
+PUN10878,2026-01-17 00:00:00,Hadapsar,16,Low,Partner A,56,71,94.65,Delayed,15
+PUN10879,2026-03-27 00:00:00,Hadapsar,11.9,Low,Partner E,40,46,62.27,Delayed,6
+PUN10880,2026-03-31 00:00:00,Wakad,21,High,Partner E,61,82,144.81,Failed,21
+PUN10881,2026-02-13 00:00:00,Wakad,17.2,High,Partner B,60,92,99,Failed,32
+PUN10882,2026-01-25 00:00:00,Kothrud,3.1,Medium,Partner D,18,31,51.37,Delayed,13
+PUN10883,2026-01-17 00:00:00,Hinjewadi,16.5,High,Partner B,53,77,123.46,Delayed,24
+PUN10884,2026-01-13 00:00:00,Viman Nagar,7.9,Medium,Partner D,30,60,68.72,Delayed,30
+PUN10885,2026-03-25 00:00:00,Wakad,15.4,Medium,Partner A,47,50,98.2,Failed,3
+PUN10886,2026-01-25 00:00:00,Baner,17.5,Medium,Partner B,59,49,93.22,Delivered,-10
+PUN10887,2026-03-09 00:00:00,Hinjewadi,6.9,High,Partner E,26,45,70.72,Delayed,19
+PUN10888,2026-01-10 00:00:00,Viman Nagar,12.2,Low,Partner B,46,49,88.1,Delayed,3
+PUN10889,2026-03-08 00:00:00,Pimpri-Chinchwad,6,High,Partner B,27,54,76.57,Delayed,27
+PUN10890,2026-01-18 00:00:00,Baner,2.7,High,Partner A,16,35,53.11,Delayed,19
+PUN10891,2026-03-27 00:00:00,Kharadi,10.4,Low,Partner E,38,47,71.65,Delayed,9
+PUN10892,2026-02-03 00:00:00,Hadapsar,10,Medium,Partner E,36,74,82.98,Delayed,38
+PUN10893,2026-01-08 00:00:00,Hinjewadi,24.9,High,Partner C,68,96,158.22,Delayed,28
+PUN10894,2026-02-09 00:00:00,Kharadi,12,Medium,Partner C,46,66,73.45,Delayed,20
+PUN10895,2026-03-24 00:00:00,Kothrud,9.3,High,Partner C,29,45,77.96,Delayed,16
+PUN10896,2026-02-11 00:00:00,Hadapsar,15.1,High,Partner A,44,45,99.75,Delayed,1
+PUN10897,2026-02-10 00:00:00,Hadapsar,3.6,Medium,Partner B,19,10,53.29,Delivered,-9
+PUN10898,2026-01-06 00:00:00,Baner,24.1,Medium,Partner E,71,73,135.21,Delayed,2
+PUN10899,2026-02-21 00:00:00,Kharadi,16.4,High,Partner E,52,39,114.16,Delivered,-13
+PUN10900,2026-01-26 00:00:00,Hadapsar,19.2,Medium,Partner B,63,77,137.47,Delayed,14
+PUN10901,2026-03-05 00:00:00,Wakad,5.5,Low,Partner E,24,19,50.26,Delivered,-5
+PUN10902,2026-02-28 00:00:00,Hinjewadi,11.1,Low,Partner B,39,23,83.24,Delivered,-16
+PUN10903,2026-02-25 00:00:00,Wakad,11.4,Medium,Partner A,33,43,82.21,Delayed,10
+PUN10904,2026-02-28 00:00:00,Baner,20.8,High,Partner A,59,68,115.17,Delayed,9
+PUN10905,2026-03-11 00:00:00,Viman Nagar,1.5,High,Partner A,15,38,52.99,Delayed,23
+PUN10906,2026-02-02 00:00:00,Pimpri-Chinchwad,8.6,Medium,Partner B,29,45,70.66,Delayed,16
+PUN10907,2026-02-22 00:00:00,Baner,24.6,Low,Partner B,73,65,109.97,Delivered,-8
+PUN10908,2026-01-22 00:00:00,Hinjewadi,12.7,Medium,Partner D,38,43,82.7,Delayed,5
+PUN10909,2026-01-21 00:00:00,Hadapsar,10.5,High,Partner E,34,55,77.83,Delayed,21
+PUN10910,2026-03-11 00:00:00,Kharadi,4.3,Low,Partner E,20,10,42.93,Delivered,-10
+PUN10911,2026-03-11 00:00:00,Kharadi,24.4,Medium,Partner D,82,93,160.24,Delayed,11
+PUN10912,2026-01-04 00:00:00,Kothrud,2,Low,Partner D,16,10,35.67,Delivered,-6
+PUN10913,2026-03-16 00:00:00,Baner,18.8,Medium,Partner A,59,74,135.23,Delayed,15
+PUN10914,2026-03-03 00:00:00,Hinjewadi,19.6,High,Partner D,67,80,109.94,Delayed,13
+PUN10915,2026-03-03 00:00:00,Kothrud,7.2,Medium,Partner B,30,21,63.48,Delivered,-9
+PUN10916,2026-01-24 00:00:00,Hadapsar,17.3,Medium,Partner C,55,56,88.12,Delayed,1
+PUN10917,2026-02-24 00:00:00,Viman Nagar,3.7,Medium,Partner B,17,19,54.01,Delayed,2
+PUN10918,2026-01-09 00:00:00,Baner,7.5,High,Partner D,31,62,74.23,Delayed,31
+PUN10919,2026-01-03 00:00:00,Viman Nagar,20,Low,Partner E,64,66,116.56,Delayed,2
+PUN10920,2026-01-31 00:00:00,Hinjewadi,21.8,Medium,Partner B,67,64,139.36,Delivered,-3
+PUN10921,2026-02-09 00:00:00,Viman Nagar,15.8,Medium,Partner E,54,82,99.38,Delayed,28
+PUN10922,2026-02-05 00:00:00,Viman Nagar,13.4,High,Partner B,44,70,95.47,Delayed,26
+PUN10923,2026-01-24 00:00:00,Hinjewadi,5.2,Medium,Partner E,24,28,63.11,Delayed,4
+PUN10924,2026-01-06 00:00:00,Hinjewadi,3,Low,Partner B,19,10,41.23,Delivered,-9
+PUN10925,2026-03-07 00:00:00,Baner,4.3,Medium,Partner E,20,23,51.01,Delayed,3
+PUN10926,2026-03-25 00:00:00,Viman Nagar,6.8,High,Partner C,28,43,73.55,Delayed,15
+PUN10927,2026-03-16 00:00:00,Kothrud,9.5,Low,Partner A,34,38,76.61,Delayed,4
+PUN10928,2026-01-04 00:00:00,Pimpri-Chinchwad,10.5,High,Partner B,38,63,76.63,Delayed,25
+PUN10929,2026-03-20 00:00:00,Hinjewadi,9.6,Low,Partner C,37,47,63.7,Delayed,10
+PUN10930,2026-01-06 00:00:00,Hadapsar,7.1,Medium,Partner A,25,14,58.08,Delivered,-11
+PUN10931,2026-02-20 00:00:00,Viman Nagar,13.5,Medium,Partner B,46,57,92.68,Delayed,11
+PUN10932,2026-03-03 00:00:00,Hinjewadi,20.9,High,Partner C,57,73,108.99,Delayed,16
+PUN10933,2026-02-26 00:00:00,Kothrud,8.1,Medium,Partner C,32,72,67.54,Delayed,40
+PUN10934,2026-03-07 00:00:00,Kharadi,23.6,High,Partner C,68,87,128.82,Delayed,19
+PUN10935,2026-03-20 00:00:00,Baner,22,High,Partner D,71,82,140.33,Delayed,11
+PUN10936,2026-03-16 00:00:00,Viman Nagar,5.3,Medium,Partner E,21,30,64.1,Delayed,9
+PUN10937,2026-01-08 00:00:00,Kharadi,20,High,Partner A,63,81,145.03,Delayed,18
+PUN10938,2026-01-26 00:00:00,Hinjewadi,15,High,Partner E,44,38,121.71,Delivered,-6
+PUN10939,2026-02-20 00:00:00,Hinjewadi,14.8,Low,Partner E,52,57,92.9,Delayed,5
+PUN10940,2026-02-14 00:00:00,Hadapsar,10.7,Medium,Partner E,41,45,68.21,Delayed,4
+PUN10941,2026-02-13 00:00:00,Hadapsar,13.3,High,Partner C,50,68,91.78,Delayed,18
+PUN10942,2026-01-05 00:00:00,Viman Nagar,10.8,Low,Partner E,40,30,82.38,Delivered,-10
+PUN10943,2026-03-11 00:00:00,Kharadi,14.2,High,Partner D,49,54,100.6,Failed,5
+PUN10944,2026-01-26 00:00:00,Pimpri-Chinchwad,16.3,High,Partner B,46,75,98.12,Delayed,29
+PUN10945,2026-03-09 00:00:00,Kharadi,17.3,Low,Partner C,50,63,107.28,Delayed,13
+PUN10946,2026-01-19 00:00:00,Hinjewadi,14,Medium,Partner A,45,58,87.48,Delayed,13
+PUN10947,2026-03-25 00:00:00,Pimpri-Chinchwad,18.5,Medium,Partner B,61,47,102.93,Delivered,-14
+PUN10948,2026-01-20 00:00:00,Viman Nagar,4.8,Medium,Partner B,24,38,61.38,Delayed,14
+PUN10949,2026-01-12 00:00:00,Hinjewadi,6.5,Low,Partner B,24,10,58.44,Delivered,-14
+PUN10950,2026-02-16 00:00:00,Hadapsar,20.7,Low,Partner E,70,62,108.21,Delivered,-8
+PUN10951,2026-01-01 00:00:00,Kothrud,9.1,Medium,Partner E,35,53,84.6,Delayed,18
+PUN10952,2026-03-31 00:00:00,Wakad,2,High,Partner C,15,41,54.25,Delayed,26
+PUN10953,2026-01-14 00:00:00,Pimpri-Chinchwad,5.1,High,Partner E,21,44,69.76,Delayed,23
+PUN10954,2026-03-05 00:00:00,Wakad,6.8,Medium,Partner E,24,48,55.94,Delayed,24
+PUN10955,2026-02-07 00:00:00,Hinjewadi,24,Low,Partner E,72,79,104.3,Delayed,7
+PUN10956,2026-02-06 00:00:00,Kharadi,15,Medium,Partner C,50,34,103.74,Delivered,-16
+PUN10957,2026-01-11 00:00:00,Hadapsar,23.4,Low,Partner C,62,58,147.79,Delivered,-4
+PUN10958,2026-03-18 00:00:00,Baner,15,High,Partner D,48,66,113.39,Delayed,18
+PUN10959,2026-01-03 00:00:00,Baner,12.8,High,Partner D,47,63,87.69,Delayed,16
+PUN10960,2026-02-02 00:00:00,Wakad,8.9,High,Partner D,35,46,74.28,Delayed,11
+PUN10961,2026-01-06 00:00:00,Kothrud,15.7,High,Partner D,56,62,125.23,Delayed,6
+PUN10962,2026-02-19 00:00:00,Wakad,4.8,Low,Partner B,21,50,41.07,Delayed,29
+PUN10963,2026-01-10 00:00:00,Hinjewadi,22.6,High,Partner B,62,75,142.19,Delayed,13
+PUN10964,2026-01-05 00:00:00,Kothrud,21,Medium,Partner D,68,104,99.95,Delayed,36
+PUN10965,2026-01-23 00:00:00,Baner,9,High,Partner D,32,36,73.82,Delayed,4
+PUN10966,2026-01-10 00:00:00,Kharadi,23.9,Medium,Partner A,60,76,146.87,Delayed,16
+PUN10967,2026-02-13 00:00:00,Hadapsar,20.9,High,Partner B,58,79,143.71,Delayed,21
+PUN10968,2026-01-02 00:00:00,Pimpri-Chinchwad,17.2,High,Partner A,52,59,111.28,Delayed,7
+PUN10969,2026-01-13 00:00:00,Hadapsar,4.4,Low,Partner A,20,14,40.57,Delivered,-6
+PUN10970,2026-02-09 00:00:00,Hinjewadi,12.7,Medium,Partner E,40,48,98.94,Delayed,8
+PUN10971,2026-01-02 00:00:00,Wakad,13.4,High,Partner C,41,49,92.47,Delayed,8
+PUN10972,2026-03-25 00:00:00,Hinjewadi,7,Medium,Partner B,24,29,65.49,Delayed,5
+PUN10973,2026-03-06 00:00:00,Pimpri-Chinchwad,3.4,Medium,Partner D,19,10,53.43,Delivered,-9
+PUN10974,2026-03-04 00:00:00,Hadapsar,19.8,Low,Partner D,61,70,91.72,Delayed,9
+PUN10975,2026-03-14 00:00:00,Pimpri-Chinchwad,4.4,Low,Partner C,22,37,48.55,Delayed,15
+PUN10976,2026-01-17 00:00:00,Baner,15.5,High,Partner B,44,67,98.59,Delayed,23
+PUN10977,2026-01-09 00:00:00,Hadapsar,23.5,Medium,Partner D,64,99,138.84,Delayed,35
+PUN10978,2026-03-16 00:00:00,Kothrud,22.1,Low,Partner D,68,76,112.13,Delayed,8
+PUN10979,2026-01-15 00:00:00,Kharadi,8,Medium,Partner E,31,53,78.3,Delayed,22
+PUN10980,2026-01-24 00:00:00,Pimpri-Chinchwad,21.5,Medium,Partner A,64,87,114.2,Delayed,23
+PUN10981,2026-02-07 00:00:00,Kharadi,1.5,Low,Partner D,15,10,31,Delivered,-5
+PUN10982,2026-02-04 00:00:00,Viman Nagar,1.9,Medium,Partner B,16,29,45.37,Delayed,13
+PUN10983,2026-02-18 00:00:00,Hadapsar,15.7,Medium,Partner C,47,38,103.16,Delivered,-9
+PUN10984,2026-03-10 00:00:00,Hadapsar,10.1,Medium,Partner E,35,29,77.99,Delivered,-6
+PUN10985,2026-03-03 00:00:00,Kharadi,10.6,High,Partner B,38,44,83.63,Delayed,6
+PUN10986,2026-03-01 00:00:00,Viman Nagar,14.8,Low,Partner E,48,44,95.35,Delivered,-4
+PUN10987,2026-02-19 00:00:00,Kothrud,6,Medium,Partner A,24,40,53.22,Delayed,16
+PUN10988,2026-03-19 00:00:00,Wakad,6.5,Medium,Partner D,26,39,55.3,Delayed,13
+PUN10989,2026-03-16 00:00:00,Pimpri-Chinchwad,12.9,Medium,Partner B,46,54,93.03,Delayed,8
+PUN10990,2026-01-09 00:00:00,Pimpri-Chinchwad,19.2,Medium,Partner C,54,71,109,Delayed,17
+PUN10991,2026-02-03 00:00:00,Hadapsar,16.1,Medium,Partner A,44,61,121.67,Delayed,17
+PUN10992,2026-03-17 00:00:00,Kharadi,8.5,High,Partner A,30,53,89.69,Delayed,23
+PUN10993,2026-02-04 00:00:00,Hinjewadi,11.6,Medium,Partner E,43,30,90.5,Delivered,-13
+PUN10994,2026-01-01 00:00:00,Hadapsar,5.5,Medium,Partner A,21,20,62.75,Delivered,-1
+PUN10995,2026-02-09 00:00:00,Hinjewadi,3.3,High,Partner B,20,38,60.41,Delayed,18
+PUN10996,2026-03-05 00:00:00,Kothrud,19.9,Medium,Partner E,61,78,100.95,Delayed,17
+PUN10997,2026-01-22 00:00:00,Hadapsar,7.7,Medium,Partner A,33,25,72.84,Delivered,-8
+PUN10998,2026-03-01 00:00:00,Pimpri-Chinchwad,5.7,Low,Partner C,27,27,45.1,Delivered,0
+PUN10999,2026-03-05 00:00:00,Kharadi,17.8,Low,Partner B,54,35,92.79,Delivered,-19
+PUN11000,2026-03-13 00:00:00,Kothrud,16,High,Partner C,45,75,125.77,Delayed,30
